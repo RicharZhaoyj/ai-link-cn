@@ -5,9 +5,49 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 29 Nov 2026 16:46:24 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 06:43:47 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果</title>
+            <link>https://www.qbitai.com/2026/11/513824.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513824.html</guid>
+            <description>AI在数学领域开无双了……</description>
+            <category>技术前沿</category>
+            <pubDate>Mon, 30 Nov 2026 03:49:14 +0000</pubDate>
+        </item>
+        <item>
+            <title>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope</title>
+            <link>https://www.qbitai.com/2026/11/513820.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513820.html</guid>
+            <description>11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源</description>
+            <category>开源动态</category>
+            <pubDate>Mon, 30 Nov 2026 03:41:09 +0000</pubDate>
+        </item>
+        <item>
+            <title>3年20倍，自动驾驶卡车开始收「复利」</title>
+            <link>https://www.qbitai.com/2026/11/513789.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513789.html</guid>
+            <description>原生货运物理AI</description>
+            <category>技术前沿</category>
+            <pubDate>Mon, 30 Nov 2026 00:41:41 +0000</pubDate>
+        </item>
+        <item>
+            <title>From smart contact lenses to smart bandages, tech is getting closer to...</title>
+            <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</guid>
+            <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye an...</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 29 Nov 2026 21:54:57 +0000</pubDate>
+        </item>
+        <item>
+            <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
+            <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</guid>
+            <description>A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 29 Nov 2026 21:29:31 +0000</pubDate>
+        </item>
         <item>
             <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
             <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
@@ -25,52 +65,12 @@
             <pubDate>Sun, 29 Nov 2026 14:27:27 +0000</pubDate>
         </item>
         <item>
-            <title>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</title>
-            <link>https://www.qbitai.com/2026/11/513753.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513753.html</guid>
-            <description>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</description>
-            <category>技术前沿</category>
-            <pubDate>Sun, 29 Nov 2026 14:27:14 +0000</pubDate>
-        </item>
-        <item>
-            <title>腾讯AI赛马：WorkBuddy已立</title>
-            <link>https://www.qbitai.com/2026/11/513721.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513721.html</guid>
-            <description>腾讯AI赛马：WorkBuddy已立</description>
-            <category>技术前沿</category>
-            <pubDate>Sun, 29 Nov 2026 06:48:54 +0000</pubDate>
-        </item>
-        <item>
-            <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
-            <link>https://www.qbitai.com/2026/11/513695.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513695.html</guid>
-            <description>“AI股神”167页内部信曝光：A社之外，皆为输家</description>
-            <category>技术前沿</category>
-            <pubDate>Sun, 29 Nov 2026 06:37:47 +0000</pubDate>
-        </item>
-        <item>
             <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
             <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
             <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
             <category>模型发布</category>
             <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-        </item>
-        <item>
-            <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendo...</title>
-            <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
-            <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
-            <category>工具发现</category>
-            <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
-        </item>
-        <item>
-            <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s ...</title>
-            <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
-            <description>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
         </item>
     </channel>
 </rss>
