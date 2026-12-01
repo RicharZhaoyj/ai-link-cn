@@ -5,72 +5,72 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Mon, 30 Nov 2026 20:53:58 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 14:47:26 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>OpenAI’s latest model cracked a historical mystery. That’s a warning f...</title>
-            <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</guid>
-            <description>OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</description>
+            <title>AWS is making Anthropic Claude available on-premises for the first tim...</title>
+            <link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+            <description>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer'...</description>
+            <category>模型发布</category>
+            <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>FoodMarble raises $8.9M to use breath tests and AI to decode the gut m...</title>
+            <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</guid>
+            <description>The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut...</description>
             <category>全球动态</category>
-            <pubDate>Mon, 30 Nov 2026 20:09:28 +0000</pubDate>
+            <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
         </item>
         <item>
-            <title>New AI-driven chemistry discovery points the way to ‘alien science’</title>
-            <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</guid>
-            <description>Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automat...</description>
+            <title>让怪兽在游戏中跳“闪身步”，总共分几步？</title>
+            <link>https://www.qbitai.com/2026/12/514272.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514272.html</guid>
+            <description>技术红利正在向建模之外的制作链条扩散。</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 01 Dec 2026 13:33:08 +0000</pubDate>
+        </item>
+        <item>
+            <title>自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</title>
+            <link>https://www.qbitai.com/2026/12/514239.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514239.html</guid>
+            <description>车上做决定和车下改模型，可以沿着同一条记录往回查</description>
+            <category>开源动态</category>
+            <pubDate>Tue, 01 Dec 2026 10:30:08 +0000</pubDate>
+        </item>
+        <item>
+            <title>阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片</title>
+            <link>https://www.qbitai.com/2026/12/514193.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514193.html</guid>
+            <description>用更少的Token，兑现更强的智能。</description>
+            <category>模型发布</category>
+            <pubDate>Tue, 01 Dec 2026 09:39:13 +0000</pubDate>
+        </item>
+        <item>
+            <title>把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了</title>
+            <link>https://www.qbitai.com/2026/12/514133.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514133.html</guid>
+            <description>梗图、论文、CAD工程图全能重绘，还能拆开改</description>
+            <category>模型发布</category>
+            <pubDate>Tue, 01 Dec 2026 09:25:58 +0000</pubDate>
+        </item>
+        <item>
+            <title>India leads Soket’s $27M round after VCs balked at its AI model ambiti...</title>
+            <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</guid>
+            <description>Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027...</description>
             <category>全球动态</category>
-            <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+            <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
         </item>
         <item>
-            <title>Google backtracks on controversial AI training policy</title>
-            <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</guid>
-            <description>The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practice...</description>
+            <title>AI rollup startup Aries Global lands $500M in non-dilutive funding fro...</title>
+            <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</guid>
+            <description>Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue mu...</description>
             <category>全球动态</category>
-            <pubDate>Mon, 30 Nov 2026 16:44:41 +0000</pubDate>
-        </item>
-        <item>
-            <title>Nvidia tightens chip controls with new hires and tracking requirements</title>
-            <link>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</guid>
-            <description>"We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 30 Nov 2026 16:15:45 +0000</pubDate>
-        </item>
-        <item>
-            <title>请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕</title>
-            <link>https://www.qbitai.com/2026/11/513962.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513962.html</guid>
-            <description>11月28日，WISE2026商业之王大会在北京亦庄收官。</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 30 Nov 2026 14:43:33 +0000</pubDate>
-        </item>
-        <item>
-            <title>70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时</title>
-            <link>https://www.qbitai.com/2026/11/513919.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513919.html</guid>
-            <description>70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 30 Nov 2026 08:52:41 +0000</pubDate>
-        </item>
-        <item>
-            <title>百川智能携手国家超算济南中心助力山东医疗健康数智化升级</title>
-            <link>https://www.qbitai.com/2026/11/513915.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513915.html</guid>
-            <description>覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 30 Nov 2026 08:37:57 +0000</pubDate>
-        </item>
-        <item>
-            <title>从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径</title>
-            <link>https://www.qbitai.com/2026/11/513878.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/11/513878.html</guid>
-            <description>11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 30 Nov 2026 07:57:12 +0000</pubDate>
+            <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
         </item>
     </channel>
 </rss>
