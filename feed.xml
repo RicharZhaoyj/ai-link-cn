@@ -5,9 +5,33 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Fri, 04 Dec 2026 13:09:17 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 23:00:26 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chi...</title>
+            <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
+            <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+        </item>
+        <item>
+            <title>OpenAI is restricting its independent evaluators, Apollo Research exec...</title>
+            <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
+            <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+        </item>
+        <item>
+            <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
+            <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</guid>
+            <description>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 04 Dec 2026 18:52:15 +0000</pubDate>
+        </item>
         <item>
             <title>The biggest obstacle to runaway AI is paying for compute</title>
             <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
@@ -47,30 +71,6 @@
             <description>2026企业家博鳌论坛系列活动在海南博鳌举行</description>
             <category>技术前沿</category>
             <pubDate>Fri, 04 Dec 2026 06:24:02 +0000</pubDate>
-        </item>
-        <item>
-            <title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
-            <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</guid>
-            <description>Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, hi...</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
-        </item>
-        <item>
-            <title>Jensen Huang lied to Congress and should be prosecuted, Warren says</title>
-            <link>https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/</guid>
-            <description>The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Dep...</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 00:14:12 +0000</pubDate>
-        </item>
-        <item>
-            <title>Vibe-coding startups look to advertising for growth, but spam risks lo...</title>
-            <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</guid>
-            <description>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to he...</description>
-            <category>全球动态</category>
-            <pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
         </item>
     </channel>
 </rss>
