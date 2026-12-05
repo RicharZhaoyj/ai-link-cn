@@ -163,6 +163,24 @@
             margin-bottom: 24px;
         }
         
+        .tools-section-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 8px 16px;
+        }
+
+        .tools-section-links a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .tools-section-links a:hover,
+        .tools-section-links a:focus-visible {
+            text-decoration: underline;
+        }
+
         .section-title {
             font-size: 1.5rem;
             font-weight: 600;
@@ -510,7 +528,10 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">🔥 热门AI工具</h2>
-                <a href="https://tools.link.cn" style="color:var(--accent);text-decoration:none;font-weight:500;">查看全部 →</a>
+                <div class="tools-section-links">
+                    <a href="/articles/ai-tools-overview.html">AI 工具选型总览 →</a>
+                    <a href="https://tools.link.cn">浏览工具目录 →</a>
+                </div>
             </div>
             <div class="tools-grid">
                 <a href="https://tools.link.cn/tool/flux" class="tool-card" target="_blank">
@@ -524,12 +545,11 @@
                         <span class="tool-tag">开源</span>
                     </div>
                 </a>
-                <a href="https://tools.link.cn/tool/claude-3-5" class="tool-card" target="_blank">
+                <a href="https://tools.link.cn/tool/claude" class="tool-card" target="_blank">
                     <div class="tool-header">
-                        <div class="tool-name">Claude 3.5 Sonnet</div>
-                        <div class="tool-score">9.6</div>
+                        <div class="tool-name">Claude</div>
                     </div>
-                    <div class="tool-desc">Anthropic最强对话模型，编程与推理能力领先</div>
+                    <div class="tool-desc">Anthropic 的 AI 助手，适合长文档分析、写作与编程辅助</div>
                     <div class="tool-tags">
                         <span class="tool-tag">大模型</span>
                         <span class="tool-tag">编程</span>
