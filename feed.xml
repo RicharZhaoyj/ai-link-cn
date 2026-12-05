@@ -5,9 +5,49 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sat, 05 Dec 2026 06:29:10 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:51:39 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Jensen Huang does not recall</title>
+            <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
+            <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio...</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+        </item>
+        <item>
+            <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
+            <link>https://www.qbitai.com/2026/12/515552.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
+            <description>循环放进编码器，真的更有用吗？</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
+        </item>
+        <item>
+            <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
+            <link>https://www.qbitai.com/2026/12/515539.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
+            <description>Anthropic公开历代Claude训练底牌</description>
+            <category>模型发布</category>
+            <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
+        </item>
+        <item>
+            <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
+            <link>https://www.qbitai.com/2026/12/515519.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
+            <description>1999年，Agent就得有记忆了</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
+        </item>
+        <item>
+            <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
+            <link>https://www.qbitai.com/2026/12/515507.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515507.html</guid>
+            <description>两条技术路线，寻找四维空间的反例</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
+        </item>
         <item>
             <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continu...</title>
             <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
@@ -31,46 +71,6 @@
             <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
             <category>全球动态</category>
             <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
-        </item>
-        <item>
-            <title>OpenAI is restricting its independent evaluators, Apollo Research exec...</title>
-            <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
-            <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
-        </item>
-        <item>
-            <title>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</title>
-            <link>https://www.qbitai.com/2026/12/515018.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515018.html</guid>
-            <description>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</description>
-            <category>模型发布</category>
-            <pubDate>Fri, 04 Dec 2026 06:37:47 +0000</pubDate>
-        </item>
-        <item>
-            <title>豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样</title>
-            <link>https://www.qbitai.com/2026/12/514978.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514978.html</guid>
-            <description>全组共用一个AI同事，超丝滑！</description>
-            <category>技术前沿</category>
-            <pubDate>Fri, 04 Dec 2026 06:30:35 +0000</pubDate>
-        </item>
-        <item>
-            <title>SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇</title>
-            <link>https://www.qbitai.com/2026/12/514970.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514970.html</guid>
-            <description>12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行</description>
-            <category>技术前沿</category>
-            <pubDate>Fri, 04 Dec 2026 06:29:50 +0000</pubDate>
-        </item>
-        <item>
-            <title>面壁智能周树峰：密度定律推动智能从云端走向端侧</title>
-            <link>https://www.qbitai.com/2026/12/514935.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514935.html</guid>
-            <description>2026企业家博鳌论坛系列活动在海南博鳌举行</description>
-            <category>技术前沿</category>
-            <pubDate>Fri, 04 Dec 2026 06:24:02 +0000</pubDate>
         </item>
     </channel>
 </rss>
