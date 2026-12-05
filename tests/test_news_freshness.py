@@ -4,6 +4,8 @@ update: 2026-10-26
 
 import importlib.util
 from pathlib import Path
+import os
+from tempfile import TemporaryDirectory
 import re
 import sys
 from types import SimpleNamespace
@@ -97,6 +99,46 @@ class FeedRegistryTests(unittest.TestCase):
             with self.subTest(file=name):
                 matches = re.findall(pattern, (root / name).read_text(encoding="utf-8"))
                 self.assertEqual(matches, [str(len(updater.RSS_FEEDS))])
+
+
+class FeaturedToolsTests(unittest.TestCase):
+    now = NewsFreshnessTests.now
+    entry = NewsFreshnessTests.entry
+    fetch = NewsFreshnessTests.fetch
+
+    def test_template_survives_two_feed_refreshes(self):
+        root = Path(__file__).parents[1]
+        template = (root / "index_template.html").read_text(encoding="utf-8")
+        published = (root / "index.html").read_text(encoding="utf-8")
+
+        def check_featured_links(page):
+            self.assertEqual(page.count('href="/articles/ai-tools-overview.html"'), 1)
+            self.assertIn('href="https://tools.link.cn">浏览工具目录', page)
+            self.assertEqual(page.count('href="https://tools.link.cn/tool/claude"'), 1)
+            self.assertNotIn('tool/claude-3-5', page)
+            self.assertNotIn('Claude 3.5 Sonnet', page)
+
+        check_featured_links(published)
+        with TemporaryDirectory() as directory:
+            scratch = Path(directory)
+            (scratch / "index_template.html").write_text(template, encoding="utf-8")
+            output = scratch / "index.html"
+            output.write_text(published, encoding="utf-8")
+            previous_directory = Path.cwd()
+            try:
+                os.chdir(scratch)
+                first = "First AI feed fixture"
+                second = "Second AI feed fixture"
+                for title in (first, second):
+                    news = self.fetch([self.entry(title, format_datetime(self.now))])
+                    self.assertTrue(updater.update_articles_in_html(news))
+                    page = output.read_text(encoding="utf-8")
+                    check_featured_links(page)
+                    self.assertIn(title, page)
+                    if title == second:
+                        self.assertNotIn(first, page)
+            finally:
+                os.chdir(previous_directory)
 
 
 if __name__ == "__main__":
