@@ -5,9 +5,41 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sat, 05 Dec 2026 16:51:39 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 06:15:31 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
+            <link>https://www.qbitai.com/2026/12/515599.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
+            <description>Agent框架也有苦涩的教训</description>
+            <category>开源动态</category>
+            <pubDate>Sun, 06 Dec 2026 04:13:24 +0000</pubDate>
+        </item>
+        <item>
+            <title>黄仁勋，硅谷最后的古典CEO，站在二次出局路口</title>
+            <link>https://www.qbitai.com/2026/12/515585.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515585.html</guid>
+            <description>皮衣换成了夹克，没变的是面临的危机。</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 06 Dec 2026 04:01:42 +0000</pubDate>
+        </item>
+        <item>
+            <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t...</title>
+            <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+            <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec...</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+        </item>
+        <item>
+            <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo...</title>
+            <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+            <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+        </item>
         <item>
             <title>Jensen Huang does not recall</title>
             <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
@@ -33,44 +65,12 @@
             <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
         </item>
         <item>
-            <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
-            <link>https://www.qbitai.com/2026/12/515519.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
-            <description>1999年，Agent就得有记忆了</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
-        </item>
-        <item>
-            <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
-            <link>https://www.qbitai.com/2026/12/515507.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515507.html</guid>
-            <description>两条技术路线，寻找四维空间的反例</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
-        </item>
-        <item>
             <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continu...</title>
             <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
             <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
             <category>全球动态</category>
             <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-        </item>
-        <item>
-            <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-            <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
-            <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
-        </item>
-        <item>
-            <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chi...</title>
-            <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
-            <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
         </item>
     </channel>
 </rss>
