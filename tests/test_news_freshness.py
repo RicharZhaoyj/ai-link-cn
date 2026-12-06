@@ -6,7 +6,6 @@ import importlib.util
 from pathlib import Path
 import os
 from tempfile import TemporaryDirectory
-import re
 import sys
 from types import SimpleNamespace
 import unittest
@@ -92,13 +91,14 @@ class FeedRegistryTests(unittest.TestCase):
             self.assertEqual(updater.fetch_news(now=NewsFreshnessTests.now), [])
         self.assertEqual([call.args[0] for call in parse.call_args_list], self.active_urls)
 
-    def test_template_and_homepage_source_counts_match_registry(self):
+    def test_template_and_homepage_show_news_before_tools_without_fake_freshness(self):
         root = Path(__file__).parents[1]
-        pattern = r'<div class="hero-stat-num">(\d+)</div>\s*<div class="hero-stat-label">RSS信源</div>'
         for name in ("index_template.html", "index.html"):
             with self.subTest(file=name):
-                matches = re.findall(pattern, (root / name).read_text(encoding="utf-8"))
-                self.assertEqual(matches, [str(len(updater.RSS_FEEDS))])
+                page = (root / name).read_text(encoding="utf-8")
+                self.assertLess(page.index('id="news"'), page.index('id="tools"'))
+                self.assertIn('href="/feed.xml"', page)
+                self.assertNotIn("实时追踪", page)
 
 
 class FeaturedToolsTests(unittest.TestCase):
@@ -137,6 +137,45 @@ class FeaturedToolsTests(unittest.TestCase):
                     self.assertIn(title, page)
                     if title == second:
                         self.assertNotIn(first, page)
+            finally:
+                os.chdir(previous_directory)
+
+
+    def test_rendered_news_has_real_labels_order_and_refresh_time(self):
+        template = (Path(__file__).parents[1] / "index_template.html").read_text(encoding="utf-8")
+        release = self.now - timedelta(minutes=50)
+        recent = {"link": "https://www.qbitai.com/example?a=1&b=2", "category": "开源动态", "title": "AI <script> example", "summary": "Example & more", "date": release}
+        older = {"link": "https://techcrunch.com/example", "category": "全球动态", "title": "Second article here", "summary": "", "date": release - timedelta(hours=1)}
+        page = updater.render_homepage(template, [recent, older], refreshed_at=self.now)
+        self.assertIn('datetime="2026-10-07T09:00:00+08:00"', page)
+        self.assertIn('datetime="2026-10-07T08:10:00+08:00"', page)
+        self.assertLess(page.index("AI &lt;script&gt; example"), page.index("Second article here"))
+        for snippet in ("量子位", "TechCrunch", "Example &amp; more", 'data-topic="开源动态"', 'aria-pressed="true">全部', 'href="https://www.qbitai.com/example?a=1&amp;b=2"'):
+            self.assertIn(snippet, page)
+
+    def test_rendered_empty_page_has_no_timestamp_or_filter_buttons(self):
+        template = (Path(__file__).parents[1] / "index_template.html").read_text(encoding="utf-8")
+        invalid = {"link": "javascript:alert(1)", "category": "技术前沿", "title": "bad link", "date": self.now}
+        page = updater.render_homepage(template, [invalid], refreshed_at=self.now)
+        self.assertIn("当前没有可展示的资讯", page)
+        for snippet in ('class="refresh-time"', '<button', "javascript:", "bad link"):
+            self.assertNotIn(snippet, page)
+
+    def test_empty_or_unchanged_refresh_does_not_replace_homepage(self):
+        template = (Path(__file__).parents[1] / "index_template.html").read_text(encoding="utf-8")
+        news = self.fetch([self.entry("Same AI feed fixture", format_datetime(self.now))])
+        with TemporaryDirectory() as directory:
+            scratch = Path(directory)
+            (scratch / "index_template.html").write_text(template, encoding="utf-8")
+            existing = updater.render_homepage(template, news, refreshed_at=self.now)
+            output = scratch / "index.html"
+            output.write_text(existing, encoding="utf-8")
+            previous_directory = Path.cwd()
+            try:
+                os.chdir(scratch)
+                self.assertFalse(updater.update_articles_in_html([]))
+                self.assertFalse(updater.update_articles_in_html(news, refreshed_at=self.now + timedelta(hours=1)))
+                self.assertEqual(output.read_text(encoding="utf-8"), existing)
             finally:
                 os.chdir(previous_directory)
 

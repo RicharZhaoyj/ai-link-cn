@@ -14,6 +14,7 @@ import html
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 from xml.sax.saxutils import escape
+from urllib.parse import urlsplit
 
 RSS_FEEDS = [
     {
@@ -99,6 +100,9 @@ def fetch_news(limit=8, now=None):
                 
                 if title.lower() in seen_titles or len(title) < 10:
                     continue
+                link = entry.get("link", "")
+                if not article_host(link):
+                    continue
                 seen_titles.add(title.lower())
                 
                 summary = clean_html(entry.get("summary", "") or entry.get("description", ""))
@@ -115,7 +119,7 @@ def fetch_news(limit=8, now=None):
                 
                 news_list.append({
                     "title": title,
-                    "link": entry.get("link", ""),
+                    "link": link,
                     "date": pub_date,
                     "date_str": pub_date.strftime("%Y.%m.%d"),
                     "summary": summary,
@@ -141,75 +145,101 @@ def fetch_news(limit=8, now=None):
     
     return final_list
 
-def update_articles_in_html(news_list):
-    """更新 index.html 中的文章列表 - 使用模板文件"""
+
+SOURCE_NAMES = {
+    "qbitai.com": "量子位",
+    "36kr.com": "36氪",
+    "zhidx.com": "智东西",
+    "techcrunch.com": "TechCrunch",
+    "venturebeat.com": "VentureBeat",
+}
+
+SHANGHAI = timezone(timedelta(hours=8))
+REFRESH_TIMESTAMP = re.compile(r'(<time class="refresh-time" datetime=")[^"]+(">)[^<]+(</time>)')
+
+
+def article_host(link):
+    """Only render absolute HTTP(S) article links from the RSS input."""
+    if not isinstance(link, str) or any(c.isspace() or c == "\\" for c in link):
+        return None
+    try:
+        url = urlsplit(link)
+        host = url.hostname
+        if url.scheme not in {"http", "https"} or not host or url.username or url.password:
+            return None
+        return host.removeprefix("www.")
+    except ValueError:
+        return None
+
+
+def render_homepage(template, news_list, refreshed_at=None):
+    """Render the snapshot with the feed's data, without fabricating empty state or dates."""
+    start = "<!-- NEWS_PLACEHOLDER_START -->"
+    end = "<!-- NEWS_PLACEHOLDER_END -->"
+    if not all(template.count(marker) == 1 for marker in (start, end, "<!-- NEWS_STATUS -->", "<!-- NEWS_TOPICS -->")):
+        raise ValueError("首页模板缺少唯一的资讯占位标记")
+    head, remainder = template.split(start, 1)
+    _, tail = remainder.split(end, 1)
+    esc = html.escape
+    cards = []
+    topics = []
+    for item in news_list:
+        host = article_host(item["link"])
+        if not host:
+            continue
+        source = SOURCE_NAMES.get(host, host)
+        category = item["category"]
+        if category not in topics:
+            topics.append(category)
+        date = item["date"].astimezone(SHANGHAI)
+        summary = f'<p class="summary">{esc(item["summary"])}</p>' if item["summary"] else ""
+        label = '<span class="topic-label">最新</span>' if not cards else ''
+        cards.append(
+            f'<a href="{esc(item["link"])}" class="article-item" data-topic="{esc(category)}">'
+            f'<div class="meta">{label}<span class="topic-label">{esc(category)}</span>'
+            f'<span>{esc(source)}</span><time datetime="{date.isoformat()}">{date:%m-%d %H:%M}</time></div>'
+            f'<h3 class="article-title">{esc(item["title"])}</h3>{summary}</a>'
+        )
+    stamp = (refreshed_at or datetime.now(timezone.utc)).astimezone(SHANGHAI)
+    if cards:
+        status = (
+            f'<p class="status">最近更新：<time class="refresh-time" datetime="{stamp.isoformat()}">'
+            f'{stamp:%Y-%m-%d %H:%M}</time>（北京时间）</p>'
+        )
+    else:
+        status = '<p class="status">当前没有可展示的资讯</p>'
+    topic_buttons = []
+    if len(topics) > 1:
+        topic_buttons.append('<button class="topic-button" type="button" data-topic="" aria-pressed="true">全部</button>')
+        for category in topics:
+            topic_buttons.append(
+                f'<button class="topic-button" type="button" data-topic="{esc(category)}" aria-pressed="false">{esc(category)}</button>'
+            )
+    if not cards:
+        cards.append('<p class="empty">暂未收录符合条件的资讯，可稍后再查看。</p>')
+
+    head = head.replace("<!-- NEWS_STATUS -->", status, 1)
+    head = head.replace("<!-- NEWS_TOPICS -->", "\n                ".join(topic_buttons), 1)
+    return head + start + "\n                " + "\n                ".join(cards) + "\n                " + end + tail
+
+
+def update_articles_in_html(news_list, refreshed_at=None):
+    """Only replace a published news snapshot after a successful, meaningful refresh."""
+    if not any(article_host(item["link"]) for item in news_list):
+        print("未获取到可用资讯，保留上一次成功更新")
+        return False
     with open("index.html", "r", encoding="utf-8") as f:
         existing_content = f.read()
-
-    # 使用模板生成候选首页，但先与当前首页比较，避免仅刷新 sitemap 日期。
-    template_path = "index_template.html"
-    if os.path.exists(template_path):
-        with open(template_path, "r", encoding="utf-8") as f:
-            content = f.read()
-    else:
-        content = existing_content
-    
-    today = datetime.now().strftime("%Y.%m.%d")
-    
-    articles_html = ""
-    for i, item in enumerate(news_list):
-        article = f'''                <a href="{item["link"]}" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">{item["date_str"]} · {item["category"]}</div>
-                        <div class="article-title">{item["title"]}</div>
-                        <div class="article-summary">{item["summary"]}</div>
-                    </div>
-                </a>
-'''
-        articles_html += article
-    
-    # 新模板使用 NEWS_PLACEHOLDER_START 标记
-    start_marker = '<!-- NEWS_PLACEHOLDER_START -->'
-    
-    start_idx = content.find(start_marker)
-    
-    if start_idx == -1:
-        # 兼容旧模板
-        start_marker = '<div class="article-list">'
-        end_marker = '<div class="container" style="text-align:center;">'
-        
-        start_idx = content.find(start_marker)
-        end_idx = content.find(end_marker, start_idx)
-        
-        if start_idx == -1 or end_idx == -1:
-            print("警告: 未找到匹配的标记，内容未更新")
-            return False
-        
-        new_content = (
-            content[:start_idx + len(start_marker)]
-            + "\n"
-            + articles_html
-            + "                </div>\n            </div>\n        </div>\n    </div>\n    <footer>\n        "
-            + content[end_idx:]
-        )
-    else:
-        # 新模板处理
-        new_content = (
-            content[:start_idx + len(start_marker)]
-            + "\n"
-            + articles_html
-            + "            </div>\n        </div>\n    </div>\n"
-            + content[start_idx + len(start_marker):]
-        )
-    
-    if new_content == existing_content:
+    with open("index_template.html", "r", encoding="utf-8") as f:
+        template = f.read()
+    new_content = render_homepage(template, news_list, refreshed_at=refreshed_at)
+    without_stamp = lambda page: REFRESH_TIMESTAMP.sub(r"\1\2\3", page)
+    if without_stamp(new_content) == without_stamp(existing_content):
         print("新闻内容无实质变化，保持 index.html 与 sitemap lastmod 不变")
         return False
-
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(new_content)
-
-    print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M')}] 成功更新 {len(news_list)} 条 AI 新闻，更新日期: {today}")
+    print(f"成功更新 {len(news_list)} 条 AI 新闻")
     return True
 
 def update_homepage_sitemap_lastmod():

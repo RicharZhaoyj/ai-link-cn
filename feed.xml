@@ -5,72 +5,72 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Fri, 04 Dec 2026 23:00:26 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 06:15:31 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chi...</title>
-            <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
-            <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+            <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
+            <link>https://www.qbitai.com/2026/12/515599.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
+            <description>Agent框架也有苦涩的教训</description>
+            <category>开源动态</category>
+            <pubDate>Sun, 06 Dec 2026 04:13:24 +0000</pubDate>
         </item>
         <item>
-            <title>OpenAI is restricting its independent evaluators, Apollo Research exec...</title>
-            <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
-            <description>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+            <title>黄仁勋，硅谷最后的古典CEO，站在二次出局路口</title>
+            <link>https://www.qbitai.com/2026/12/515585.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515585.html</guid>
+            <description>皮衣换成了夹克，没变的是面临的危机。</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 06 Dec 2026 04:01:42 +0000</pubDate>
         </item>
         <item>
-            <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
-            <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</guid>
-            <description>Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</description>
+            <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t...</title>
+            <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+            <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec...</description>
             <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 18:52:15 +0000</pubDate>
+            <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
         </item>
         <item>
-            <title>The biggest obstacle to runaway AI is paying for compute</title>
-            <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</guid>
-            <description>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing ...</description>
+            <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo...</title>
+            <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+            <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
             <category>全球动态</category>
-            <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+            <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
         </item>
         <item>
-            <title>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</title>
-            <link>https://www.qbitai.com/2026/12/515018.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515018.html</guid>
-            <description>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</description>
+            <title>Jensen Huang does not recall</title>
+            <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
+            <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio...</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+        </item>
+        <item>
+            <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
+            <link>https://www.qbitai.com/2026/12/515552.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
+            <description>循环放进编码器，真的更有用吗？</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
+        </item>
+        <item>
+            <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
+            <link>https://www.qbitai.com/2026/12/515539.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
+            <description>Anthropic公开历代Claude训练底牌</description>
             <category>模型发布</category>
-            <pubDate>Fri, 04 Dec 2026 06:37:47 +0000</pubDate>
+            <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
         </item>
         <item>
-            <title>豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样</title>
-            <link>https://www.qbitai.com/2026/12/514978.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514978.html</guid>
-            <description>全组共用一个AI同事，超丝滑！</description>
-            <category>技术前沿</category>
-            <pubDate>Fri, 04 Dec 2026 06:30:35 +0000</pubDate>
-        </item>
-        <item>
-            <title>SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇</title>
-            <link>https://www.qbitai.com/2026/12/514970.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514970.html</guid>
-            <description>12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行</description>
-            <category>技术前沿</category>
-            <pubDate>Fri, 04 Dec 2026 06:29:50 +0000</pubDate>
-        </item>
-        <item>
-            <title>面壁智能周树峰：密度定律推动智能从云端走向端侧</title>
-            <link>https://www.qbitai.com/2026/12/514935.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/514935.html</guid>
-            <description>2026企业家博鳌论坛系列活动在海南博鳌举行</description>
-            <category>技术前沿</category>
-            <pubDate>Fri, 04 Dec 2026 06:24:02 +0000</pubDate>
+            <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continu...</title>
+            <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+            <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
         </item>
     </channel>
 </rss>

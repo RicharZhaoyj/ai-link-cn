@@ -4,405 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI News · AI热点资讯 | 每日人工智能前沿动态</title>
-    <meta name="description" content="AI.link.cn 提供每日AI热点资讯，覆盖大模型发布、开源动态、商业观察、技术前沿等领域。一站式掌握人工智能最新进展。">
+    <meta name="description" content="AI.link.cn 提供AI 热点资讯，覆盖大模型发布、开源动态、商业观察、技术前沿等领域。一站式掌握人工智能最新进展。">
     <meta name="keywords" content="AI新闻, 人工智能资讯, AI热点, 大模型新闻, GPT, Claude, AI行业动态, AI技术前沿">
-    <link rel="canonical" href="https://ai.link.cn">
+    <link rel="canonical" href="https://ai.link.cn/">
     <meta property="og:title" content="AI News · AI热点资讯">
-    <meta property="og:description" content="每日AI热点资讯，覆盖大模型、开源、商业、技术等领域">
+    <meta property="og:description" content="AI 热点资讯，覆盖大模型、开源、商业、技术等领域">
     <meta property="og:url" content="https://ai.link.cn">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_CN">
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="AI News · AI热点资讯">
-    <meta name="twitter:description" content="每日AI热点资讯，一站式掌握人工智能最新进展">
+    <meta name="twitter:description" content="AI 热点资讯，一站式掌握人工智能最新进展">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-        
-        :root {
-            --bg: #0a0f1a;
-            --surface: #111827;
-            --surface-2: #1f2937;
-            --text: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent: #a855f7;
-            --accent-light: #c084fc;
-        }
-        
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        body {
-            font-family: 'Inter', -apple-system, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-        }
-        
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-        
-        /* Header */
-        header {
-            padding: 20px 0;
-            border-bottom: 1px solid rgba(168, 85, 247, 0.2);
-            background: rgba(10, 15, 26, 0.95);
-            backdrop-filter: blur(12px);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        
-        .nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .logo {
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: var(--accent);
-            letter-spacing: -0.02em;
-        }
-        
-        .nav-links {
-            display: flex;
-            gap: 24px;
-            list-style: none;
-        }
-        
-        .nav-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.2s;
-        }
-        
-        .nav-links a:hover { color: var(--accent); }
-        
-        .sister-nav {
-            display: flex;
-            gap: 8px;
-            align-items: center;
-        }
-        
-        .sister-dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            transition: all 0.2s;
-            display: block;
-        }
-        
-        .sister-dot:hover {
-            transform: scale(1.5);
-            box-shadow: 0 0 12px currentColor;
-        }
-        
-        .sister-dot.tools { background: #3b82f6; }
-        .sister-dot.tool { background: #06b6d4; }
-        .sister-dot.prompts { background: #22c55e; }
-        .sister-dot.signal { background: #f97316; }
-        
-        /* Hero */
-        .hero {
-            padding: 80px 0 60px;
-            text-align: center;
-            background: linear-gradient(180deg, rgba(168, 85, 247, 0.08) 0%, transparent 100%);
-        }
-        
-        .hero h1 {
-            font-size: 2.8rem;
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            margin-bottom: 16px;
-            color: var(--text);
-        }
-        
-        .hero h1 span {
-            color: var(--accent);
-        }
-        
-        .hero p {
-            font-size: 1.15rem;
-            color: var(--text-muted);
-            max-width: 500px;
-            margin: 0 auto 32px;
-        }
-        
-        .hero-stats {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin-top: 24px;
-        }
-        
-        .hero-stat {
-            text-align: center;
-        }
-        
-        .hero-stat-num {
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--accent);
-        }
-        
-        .hero-stat-label {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-        
-        /* Sister Cards */
-        .sister-section {
-            padding: 60px 0;
-        }
-        
-        .section-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 24px;
-        }
-        
-        .tools-section-links {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-            gap: 8px 16px;
-        }
-
-        .tools-section-links a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .tools-section-links a:hover,
-        .tools-section-links a:focus-visible {
-            text-decoration: underline;
-        }
-
-        .section-title {
-            font-size: 1.5rem;
-            font-weight: 600;
-            color: var(--text);
-        }
-        
-        .sister-cards-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-        }
-        
-        .sister-card {
-            background: var(--surface);
-            border: 1px solid rgba(168, 85, 247, 0.15);
-            border-radius: 12px;
-            padding: 24px;
-            text-decoration: none;
-            color: inherit;
-            transition: all 0.3s;
-            display: block;
-        }
-        
-        .sister-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-2px);
-            background: rgba(168, 85, 247, 0.08);
-        }
-        
-        .sister-card-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            margin-bottom: 12px;
-        }
-        
-        .sister-card-icon.tools { background: rgba(59, 130, 246, 0.2); color: #3b82f6; }
-        .sister-card-icon.tool { background: rgba(6, 182, 212, 0.2); color: #06b6d4; }
-        .sister-card-icon.prompts { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
-        .sister-card-icon.signal { background: rgba(249, 115, 22, 0.2); color: #f97316; }
-        
-        .sister-card-name {
-            font-size: 1rem;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-        
-        .sister-card-desc {
-            color: var(--text-muted);
-            font-size: 0.85rem;
-        }
-        
-        /* Featured Tools */
-        .tools-section {
-            padding: 60px 0;
-            background: var(--surface);
-        }
-        
-        .tools-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-        }
-        
-        .tool-card {
-            background: var(--surface-2);
-            border: 1px solid rgba(168, 85, 247, 0.1);
-            border-radius: 16px;
-            padding: 24px;
-            text-decoration: none;
-            color: inherit;
-            transition: all 0.3s;
-        }
-        
-        .tool-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-2px);
-        }
-        
-        .tool-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-        }
-        
-        .tool-name {
-            font-size: 1.2rem;
-            font-weight: 600;
-        }
-        
-        .tool-score {
-            background: rgba(34, 197, 94, 0.2);
-            color: #4ade80;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-        }
-        
-        .tool-desc {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            margin-bottom: 16px;
-        }
-        
-        .tool-tags {
-            display: flex;
-            gap: 8px;
-        }
-        
-        .tool-tag {
-            background: rgba(168, 85, 247, 0.1);
-            color: var(--accent-light);
-            padding: 4px 10px;
-            border-radius: 12px;
-            font-size: 0.75rem;
-        }
-        
-        /* News Section */
-        .news-section {
-            padding: 60px 0;
-        }
-        
-        .article-list {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        
-        .article-item {
-            display: flex;
-            gap: 24px;
-            padding: 20px;
-            background: var(--surface);
-            border-radius: 12px;
-            border: 1px solid rgba(168, 85, 247, 0.1);
-            transition: all 0.3s;
-            text-decoration: none;
-            color: inherit;
-        }
-        
-        .article-item:hover {
-            border-color: var(--accent);
-            background: rgba(168, 85, 247, 0.05);
-        }
-        
-        .article-content { flex: 1; }
-        
-        .article-meta {
-            font-size: 0.85rem;
-            color: var(--accent);
-            margin-bottom: 8px;
-        }
-        
-        .article-title {
-            font-size: 1.15rem;
-            font-weight: 600;
-            line-height: 1.5;
-            margin-bottom: 8px;
-            transition: color 0.2s;
-        }
-        
-        .article-item:hover .article-title {
-            color: var(--accent-light);
-        }
-        
-        .article-summary {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-        
-        /* Footer */
-        footer {
-            padding: 40px 0;
-            border-top: 1px solid rgba(168, 85, 247, 0.2);
-            margin-top: 40px;
-        }
-        
-        .footer-sites {
-            display: flex;
-            justify-content: center;
-            gap: 24px;
-            margin-bottom: 16px;
-        }
-        
-        .footer-site-link {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.9rem;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            transition: color 0.2s;
-        }
-        
-        .footer-site-link:hover { color: var(--text); }
-        
-        .footer-site-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-        }
-        
-        .footer-copyright {
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.85rem;
-        }
-        
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .hero h1 { font-size: 2rem; }
-            .hero-stats { gap: 20px; }
-            .sister-cards-grid { grid-template-columns: repeat(2, 1fr); }
-            .tools-grid { grid-template-columns: 1fr; }
-            .hero-stat-num { font-size: 1.5rem; }
+        :root { color-scheme: dark; --bg:#0a111c; --panel:#121e30; --edge:#293a52; --ink:#f4f7fb; --muted:#b0bed0; --accent:#d7b6ff; }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 system-ui,-apple-system,"Microsoft YaHei",sans-serif; }
+        a { color:var(--accent); text-underline-offset:.22em; }
+        a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+        h1,h2,h3,p { margin:0; }
+        .shell { width:min(100% - 2rem, 69rem); margin-inline:auto; }
+        header { border-bottom:1px solid var(--edge); }
+        .nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.25rem 1.25rem; min-height:3.7rem; }
+        .nav-links,.section-links,.related,.topics { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem 1rem; }
+        .nav a,.related a { display:inline-flex; min-height:2.75rem; align-items:center; }
+        .brand { color:var(--ink); text-decoration:none; font-size:1.18rem; font-weight:800; letter-spacing:-.03em; }
+        .intro { padding:clamp(1.25rem, 4vw, 2.8rem) 0 1.25rem; }
+        .kicker { color:var(--accent); font-weight:700; font-size:.875rem; }
+        h1 { font-size:clamp(2rem, 5.5vw, 3.6rem); line-height:1.16; letter-spacing:-.045em; margin:.25rem 0 .5rem; }
+        h2 { font-size:clamp(1.25rem, 3vw, 1.65rem); line-height:1.3; }
+        .intro p,.status,.summary,.secondary-copy,footer { color:var(--muted); }
+        .section-header { display:flex; align-items:baseline; justify-content:space-between; gap:.5rem 1rem; flex-wrap:wrap; margin-bottom:.8rem; }
+        .status,.meta,.secondary-copy,footer { font-size:.9rem; }
+        .topics { margin:0 0 .9rem; gap:.4rem; }
+        .topics[hidden],.article-item[hidden] { display:none; }
+        .topic-button { min-height:2.75rem; border:1px solid var(--edge); background:var(--panel); color:var(--ink); padding:.32rem .76rem; border-radius:999px; font:inherit; cursor:pointer; }
+        .topic-button[aria-pressed="true"] { background:var(--accent); color:#221337; border-color:var(--accent); font-weight:700; }
+        .article-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
+        .article-item { display:flex; flex-direction:column; gap:.4rem; min-width:0; padding:clamp(.9rem,3vw,1.35rem); border:1px solid var(--edge); border-radius:1rem; background:var(--panel); color:var(--ink); text-decoration:none; overflow-wrap:anywhere; }
+        .article-item:hover,.article-item:focus-visible { border-color:var(--accent); }
+        .article-item:hover .article-title,.article-item:focus-visible .article-title { text-decoration:underline; text-underline-offset:.2em; }
+        .article-item:first-child { grid-column:1/-1; border-color:#6e50a0; background:linear-gradient(150deg,#292040,var(--panel) 75%); }
+        .article-item:first-child .article-title { font-size:clamp(1.3rem, 3.4vw, 2.1rem); }
+        .meta { display:flex; flex-wrap:wrap; gap:.25rem .7rem; align-items:center; color:var(--muted); }
+        .topic-label { color:var(--accent); font-weight:700; }
+        .article-title { font-size:1.1rem; line-height:1.42; }
+        .summary { font-size:.95rem; }
+        .empty { grid-column:1/-1; color:var(--muted); padding:1.3rem; border:1px solid var(--edge); border-radius:1rem; }
+        .tools { margin-top:2.2rem; border-top:1px solid var(--edge); padding:1.3rem 0; }
+        .section-links a { display:inline-flex; min-height:2.75rem; align-items:center; }
+        .tool-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
+        .tool { display:block; background:var(--panel); border:1px solid var(--edge); border-radius:.85rem; padding:.8rem 1rem; text-decoration:none; }
+        .tool:hover strong { text-decoration:underline; }
+        .tool strong,.tool span { display:block; }
+        footer { border-top:1px solid var(--edge); padding:1rem 0 1.35rem; }
+        .visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+        @media(max-width:42rem) {
+            .article-list,.tool-grid { grid-template-columns:1fr; }
+            .nav { gap:0 .5rem; }
+            .nav-links { gap:0 .85rem; font-size:.9rem; }
         }
     </style>
     <!-- Google Analytics -->
@@ -413,26 +72,6 @@
         gtag('js', new Date());
         gtag('config', 'G-RXRRTBXTJH');
     </script>
-    <!-- JSON-LD: WebSite + SearchAction -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "AI News · AI热点资讯",
-        "url": "https://ai.link.cn",
-        "description": "AI.link.cn 提供每日AI热点资讯，覆盖大模型发布、开源动态、商业观察、技术前沿等领域。",
-        "publisher": {
-            "@type": "Organization",
-            "name": "AI News",
-            "url": "https://ai.link.cn"
-        },
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://ai.link.cn/?q={search_term_string}",
-            "query-input": "required name=search_term_string"
-        }
-    }
-    </script>
     <!-- JSON-LD: Blog -->
     <script type="application/ld+json">
     {
@@ -440,7 +79,7 @@
         "@type": "Blog",
         "name": "AI News",
         "url": "https://ai.link.cn",
-        "description": "每日AI热点资讯，覆盖大模型、开源、商业、技术等领域",
+        "description": "AI 热点资讯，覆盖大模型、开源、商业、技术等领域",
         "publisher": {
             "@type": "Organization",
             "name": "AI News",
@@ -450,212 +89,94 @@
     </script>
 </head>
 <body>
-    <!-- Header -->
     <header>
-        <div class="container">
-            <nav class="nav">
-                <div class="logo">AI News</div>
-                <ul class="nav-links">
-                    <li><a href="#news">热点资讯</a></li>
-                    <li><a href="#tools">热门工具</a></li>
-                    <li><a href="https://tools.link.cn" target="_blank">工具导航</a></li>
-                </ul>
-                <div class="sister-nav">
-                    <a href="https://tools.link.cn" class="sister-dot tools" title="AI工具推荐" target="_blank"></a>
-                    <a href="https://tool.link.cn" class="sister-dot tool" title="AI工具LTD" target="_blank"></a>
-                    <a href="https://prompts.link.cn" class="sister-dot prompts" title="AI提示词库" target="_blank"></a>
-                    <a href="https://signal.link.cn" class="sister-dot signal" title="加密货币行情" target="_blank"></a>
-                </div>
-            </nav>
-        </div>
+        <nav class="shell nav" aria-label="主导航">
+            <a class="brand" href="/">AI News</a>
+            <div class="nav-links">
+                <a href="#news">最新资讯</a>
+                <a href="#tools">工具选型</a>
+                <a href="/feed.xml">RSS 订阅</a>
+            </div>
+        </nav>
     </header>
-
-    <!-- Hero -->
-    <div class="hero">
-        <div class="container">
-            <h1>每日<span>AI热点</span>资讯</h1>
-            <p>一站式掌握人工智能最新进展，覆盖大模型、开源动态、商业观察、技术前沿</p>
-            <div class="hero-stats">
-                <div class="hero-stat">
-                    <div class="hero-stat-num">8+</div>
-                    <div class="hero-stat-label">每日更新</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="hero-stat-num">5</div>
-                    <div class="hero-stat-label">RSS信源</div>
-                </div>
-                <div class="hero-stat">
-                    <div class="hero-stat-num">24h</div>
-                    <div class="hero-stat-label">实时追踪</div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Sister Sites -->
-    <div class="sister-section">
-        <div class="container">
+    <main class="shell">
+        <section class="intro" aria-labelledby="page-title">
+            <p class="kicker">AI.LINK.CN</p>
+            <h1 id="page-title">AI 热点资讯</h1>
+            <p>按来源发布时间查看模型、开源与行业动态，点开阅读原文。</p>
+        </section>
+        <section id="news" aria-labelledby="news-title">
             <div class="section-header">
-                <h2 class="section-title">🔗 姊妹站点</h2>
+                <h2 id="news-title">最新资讯</h2>
+                <p class="status">最近更新：<time class="refresh-time" datetime="2026-12-06T14:15:31+08:00">2026-12-06 14:15</time>（北京时间）</p>
             </div>
-            <div class="sister-cards-grid">
-                <a href="https://tools.link.cn" class="sister-card" target="_blank">
-                    <div class="sister-card-icon tools">🛠</div>
-                    <div class="sister-card-name">AI工具推荐</div>
-                    <div class="sister-card-desc">精选全球优秀AI工具</div>
-                </a>
-                <a href="https://tool.link.cn" class="sister-card" target="_blank">
-                    <div class="sister-card-icon tool">⚡</div>
-                    <div class="sister-card-name">AI工具LTD</div>
-                    <div class="sister-card-desc">终身买断授权方案</div>
-                </a>
-                <a href="https://prompts.link.cn" class="sister-card" target="_blank">
-                    <div class="sister-card-icon prompts">💬</div>
-                    <div class="sister-card-name">AI提示词库</div>
-                    <div class="sister-card-desc">免费高质量Prompt</div>
-                </a>
-                <a href="https://signal.link.cn" class="sister-card" target="_blank">
-                    <div class="sister-card-icon signal">₿</div>
-                    <div class="sister-card-name">加密货币行情</div>
-                    <div class="sister-card-desc">智能分析与信号</div>
-                </a>
+            <div class="topics" id="topics" aria-label="按主题筛选" role="group" hidden>
+                <button class="topic-button" type="button" data-topic="" aria-pressed="true">全部</button>
+                <button class="topic-button" type="button" data-topic="开源动态" aria-pressed="false">开源动态</button>
+                <button class="topic-button" type="button" data-topic="技术前沿" aria-pressed="false">技术前沿</button>
+                <button class="topic-button" type="button" data-topic="全球动态" aria-pressed="false">全球动态</button>
+                <button class="topic-button" type="button" data-topic="模型发布" aria-pressed="false">模型发布</button>
             </div>
-        </div>
-    </div>
-
-    <!-- Featured Tools -->
-    <div class="tools-section" id="tools">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">🔥 热门AI工具</h2>
-                <div class="tools-section-links">
-                    <a href="/articles/ai-tools-overview.html">AI 工具选型总览 →</a>
-                    <a href="https://tools.link.cn">浏览工具目录 →</a>
-                </div>
-            </div>
-            <div class="tools-grid">
-                <a href="https://tools.link.cn/tool/flux" class="tool-card" target="_blank">
-                    <div class="tool-header">
-                        <div class="tool-name">Flux</div>
-                        <div class="tool-score">9.4</div>
-                    </div>
-                    <div class="tool-desc">开源AI图像生成模型，超越Midjourney的画质与速度</div>
-                    <div class="tool-tags">
-                        <span class="tool-tag">图像生成</span>
-                        <span class="tool-tag">开源</span>
-                    </div>
-                </a>
-                <a href="https://tools.link.cn/tool/claude" class="tool-card" target="_blank">
-                    <div class="tool-header">
-                        <div class="tool-name">Claude</div>
-                    </div>
-                    <div class="tool-desc">Anthropic 的 AI 助手，适合长文档分析、写作与编程辅助</div>
-                    <div class="tool-tags">
-                        <span class="tool-tag">大模型</span>
-                        <span class="tool-tag">编程</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- News Section -->
-    <div class="news-section" id="news">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">📰 最新资讯</h2>
-            </div>
+            <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
             <div class="article-list">
                 <!-- NEWS_PLACEHOLDER_START -->
-                <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 全球动态</div>
-                        <div class="article-title">TSMC adds $100B to Arizona factory because everyone is thirsty for chi...</div>
-                        <div class="article-summary">You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</div>
-                    </div>
-                </a>
-                <a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 全球动态</div>
-                        <div class="article-title">OpenAI is restricting its independent evaluators, Apollo Research exec...</div>
-                        <div class="article-summary">OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</div>
-                    </div>
-                </a>
-                <a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 全球动态</div>
-                        <div class="article-title">Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</div>
-                        <div class="article-summary">Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</div>
-                    </div>
-                </a>
-                <a href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 全球动态</div>
-                        <div class="article-title">The biggest obstacle to runaway AI is paying for compute</div>
-                        <div class="article-summary">A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing ...</div>
-                    </div>
-                </a>
-                <a href="https://www.qbitai.com/2026/12/515018.html" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 模型发布</div>
-                        <div class="article-title">奥特曼马斯克握手言和！Grok Build重获全系GPT-6</div>
-                        <div class="article-summary"></div>
-                    </div>
-                </a>
-                <a href="https://www.qbitai.com/2026/12/514978.html" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 技术前沿</div>
-                        <div class="article-title">豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样</div>
-                        <div class="article-summary">全组共用一个AI同事，超丝滑！</div>
-                    </div>
-                </a>
-                <a href="https://www.qbitai.com/2026/12/514970.html" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 技术前沿</div>
-                        <div class="article-title">SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇</div>
-                        <div class="article-summary">12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行</div>
-                    </div>
-                </a>
-                <a href="https://www.qbitai.com/2026/12/514935.html" class="article-item" target="_blank">
-                    <div class="article-content">
-                        <div class="article-meta">2026.12.04 · 技术前沿</div>
-                        <div class="article-title">面壁智能周树峰：密度定律推动智能从云端走向端侧</div>
-                        <div class="article-summary">2026企业家博鳌论坛系列活动在海南博鳌举行</div>
-                    </div>
-                </a>
+                <a href="https://www.qbitai.com/2026/12/515599.html" class="article-item" data-topic="开源动态"><div class="meta"><span class="topic-label">最新</span><span class="topic-label">开源动态</span><span>量子位</span><time datetime="2026-12-06T12:13:24+08:00">12-06 12:13</time></div><h3 class="article-title">MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</h3><p class="summary">Agent框架也有苦涩的教训</p></a>
+                <a href="https://www.qbitai.com/2026/12/515585.html" class="article-item" data-topic="技术前沿"><div class="meta"><span class="topic-label">技术前沿</span><span>量子位</span><time datetime="2026-12-06T12:01:42+08:00">12-06 12:01</time></div><h3 class="article-title">黄仁勋，硅谷最后的古典CEO，站在二次出局路口</h3><p class="summary">皮衣换成了夹克，没变的是面临的危机。</p></a>
+                <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" class="article-item" data-topic="全球动态"><div class="meta"><span class="topic-label">全球动态</span><span>TechCrunch</span><time datetime="2026-12-06T04:22:40+08:00">12-06 04:22</time></div><h3 class="article-title">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t...</h3><p class="summary">OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec...</p></a>
+                <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" class="article-item" data-topic="全球动态"><div class="meta"><span class="topic-label">全球动态</span><span>TechCrunch</span><time datetime="2026-12-06T02:51:03+08:00">12-06 02:51</time></div><h3 class="article-title">YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo...</h3><p class="summary">YouTube stopped short of removing or fully demonetizing AI-generated music.</p></a>
+                <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" class="article-item" data-topic="全球动态"><div class="meta"><span class="topic-label">全球动态</span><span>TechCrunch</span><time datetime="2026-12-06T00:45:11+08:00">12-06 00:45</time></div><h3 class="article-title">Jensen Huang does not recall</h3><p class="summary">Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio...</p></a>
+                <a href="https://www.qbitai.com/2026/12/515552.html" class="article-item" data-topic="技术前沿"><div class="meta"><span class="topic-label">技术前沿</span><span>量子位</span><time datetime="2026-12-05T17:22:59+08:00">12-05 17:22</time></div><h3 class="article-title">DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</h3><p class="summary">循环放进编码器，真的更有用吗？</p></a>
+                <a href="https://www.qbitai.com/2026/12/515539.html" class="article-item" data-topic="模型发布"><div class="meta"><span class="topic-label">模型发布</span><span>量子位</span><time datetime="2026-12-05T17:19:34+08:00">12-05 17:19</time></div><h3 class="article-title">Claude预训练loss曲线公开！烧掉的算力远低预期</h3><p class="summary">Anthropic公开历代Claude训练底牌</p></a>
+                <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" class="article-item" data-topic="全球动态"><div class="meta"><span class="topic-label">全球动态</span><span>TechCrunch</span><time datetime="2026-12-05T09:29:08+08:00">12-05 09:29</time></div><h3 class="article-title">In new SEC filing, Nvidia faults its own bosses as Huang probe continu...</h3><p class="summary">Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;</p></a>
+                <!-- NEWS_PLACEHOLDER_END -->
             </div>
-        </div>
-    </div>
-
+        </section>
+        <section class="tools" id="tools" aria-labelledby="tools-title">
+            <div class="section-header">
+                <h2 id="tools-title">延伸阅读 · 工具选型</h2>
+                <div class="section-links">
+                    <a href="/articles/ai-tools-overview.html">AI 工具选型总览</a>
+                    <a href="https://tools.link.cn">浏览工具目录</a>
+                </div>
             </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
+            <div class="tool-grid">
+                <a class="tool" href="https://tools.link.cn/tool/flux"><strong>FLUX</strong><span class="secondary-copy">图像生成模型系列</span></a>
+                <a class="tool" href="https://tools.link.cn/tool/claude"><strong>Claude</strong><span class="secondary-copy">Anthropic 的 AI 助手，适合长文档分析、写作与编程辅助</span></a>
+            </div>
+        </section>
+    </main>
     <footer>
-        <div class="container">
-            <div class="footer-sites">
-                <a href="https://tools.link.cn" class="footer-site-link" target="_blank">
-                    <span class="footer-site-dot" style="background:#3b82f6;"></span>
-                    AI工具推荐
-                </a>
-                <a href="https://tool.link.cn" class="footer-site-link" target="_blank">
-                    <span class="footer-site-dot" style="background:#06b6d4;"></span>
-                    AI工具LTD
-                </a>
-                <a href="https://prompts.link.cn" class="footer-site-link" target="_blank">
-                    <span class="footer-site-dot" style="background:#22c55e;"></span>
-                    AI提示词库
-                </a>
-                <a href="https://signal.link.cn" class="footer-site-link" target="_blank">
-                    <span class="footer-site-dot" style="background:#f97316;"></span>
-                    加密货币行情
-                </a>
-            </div>
-            <div class="footer-copyright">
-                © 2026 AI News · AI.link.cn · 每日AI热点资讯
-            </div>
+        <div class="shell">
+            <nav class="related" aria-label="相关站点">
+                <a href="https://tools.link.cn">AI 工具推荐</a>
+                <a href="https://tool.link.cn">AI 工具比价</a>
+                <a href="https://prompts.link.cn">AI 提示词库</a>
+                <a href="https://signal.link.cn">加密货币行情</a>
+            </nav>
+            <p>AI News · AI.link.cn</p>
         </div>
     </footer>
+    <script>
+        (() => {
+            const topics = document.getElementById('topics');
+            const buttons = Array.from(topics.querySelectorAll('button'));
+            const cards = Array.from(document.querySelectorAll('.article-item'));
+            const status = document.getElementById('filter-status');
+            if (buttons.length < 3) return;
+            topics.hidden = false;
+            for (const button of buttons) {
+                button.addEventListener('click', () => {
+                    const category = button.dataset.topic;
+                    for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+                    let visible = 0;
+                    for (const card of cards) {
+                        card.hidden = Boolean(category && card.dataset.topic !== category);
+                        if (!card.hidden) visible++;
+                    }
+                    status.textContent = '显示 ' + visible + ' 条资讯';
+                });
+            }
+        })();
+    </script>
 </body>
 </html>
