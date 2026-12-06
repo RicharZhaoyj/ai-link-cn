@@ -5,9 +5,17 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 06 Dec 2026 06:15:31 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 16:51:35 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallibl...</title>
+            <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</guid>
+            <description>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 06 Dec 2026 16:32:36 +0000</pubDate>
+        </item>
         <item>
             <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
             <link>https://www.qbitai.com/2026/12/515599.html</link>
@@ -63,14 +71,6 @@
             <description>Anthropic公开历代Claude训练底牌</description>
             <category>模型发布</category>
             <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
-        </item>
-        <item>
-            <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continu...</title>
-            <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-            <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
         </item>
     </channel>
 </rss>
