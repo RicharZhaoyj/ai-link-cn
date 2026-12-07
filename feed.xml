@@ -5,72 +5,72 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 06 Dec 2026 06:15:31 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 06:44:01 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
-            <link>https://www.qbitai.com/2026/12/515599.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
-            <description>Agent框架也有苦涩的教训</description>
+            <title>百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利</title>
+            <link>https://www.qbitai.com/2026/12/515669.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515669.html</guid>
+            <description>模型、数据、训练框架都开源了</description>
             <category>开源动态</category>
-            <pubDate>Sun, 06 Dec 2026 04:13:24 +0000</pubDate>
+            <pubDate>Mon, 07 Dec 2026 04:55:49 +0000</pubDate>
         </item>
         <item>
-            <title>黄仁勋，硅谷最后的古典CEO，站在二次出局路口</title>
-            <link>https://www.qbitai.com/2026/12/515585.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515585.html</guid>
-            <description>皮衣换成了夹克，没变的是面临的危机。</description>
-            <category>技术前沿</category>
-            <pubDate>Sun, 06 Dec 2026 04:01:42 +0000</pubDate>
-        </item>
-        <item>
-            <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t...</title>
-            <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
-            <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
-        </item>
-        <item>
-            <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payo...</title>
-            <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
-            <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
-        </item>
-        <item>
-            <title>Jensen Huang does not recall</title>
-            <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
-            <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
-        </item>
-        <item>
-            <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
-            <link>https://www.qbitai.com/2026/12/515552.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
-            <description>循环放进编码器，真的更有用吗？</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
-        </item>
-        <item>
-            <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
-            <link>https://www.qbitai.com/2026/12/515539.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
-            <description>Anthropic公开历代Claude训练底牌</description>
+            <title>从looped到回环：脸谱心智发布回环模型基准LoopBench</title>
+            <link>https://www.qbitai.com/2026/12/515661.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515661.html</guid>
+            <description>大规模回环DiT视频生成模型即将发布</description>
             <category>模型发布</category>
-            <pubDate>Sat, 05 Dec 2026 09:19:34 +0000</pubDate>
+            <pubDate>Mon, 07 Dec 2026 03:48:56 +0000</pubDate>
         </item>
         <item>
-            <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continu...</title>
-            <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-            <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+            <title>用不完的Token别浪费！现在可以拿去攻克世纪数学难题了</title>
+            <link>https://www.qbitai.com/2026/12/515631.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515631.html</guid>
+            <description>千禧年七大难题在ShoaI开启全网直播</description>
+            <category>技术前沿</category>
+            <pubDate>Mon, 07 Dec 2026 03:47:18 +0000</pubDate>
+        </item>
+        <item>
+            <title>从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地</title>
+            <link>https://www.qbitai.com/2026/12/515608.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515608.html</guid>
+            <description>12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕</description>
+            <category>开源动态</category>
+            <pubDate>Mon, 07 Dec 2026 03:25:08 +0000</pubDate>
+        </item>
+        <item>
+            <title>Vibe-coding startup Anything shuts down its AI app builder a year afte...</title>
+            <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</guid>
+            <description>Anything is recommending that its app-building customers migrate to rival Replit.</description>
+            <category>工具发现</category>
+            <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
+        </item>
+        <item>
+            <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearin...</title>
+            <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</guid>
+            <description>This was probably inevitable.</description>
             <category>全球动态</category>
-            <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+            <pubDate>Sun, 06 Dec 2026 21:03:40 +0000</pubDate>
+        </item>
+        <item>
+            <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crime...</title>
+            <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</guid>
+            <description>The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 06 Dec 2026 20:29:22 +0000</pubDate>
+        </item>
+        <item>
+            <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallibl...</title>
+            <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</guid>
+            <description>Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 06 Dec 2026 16:32:36 +0000</pubDate>
         </item>
     </channel>
 </rss>
