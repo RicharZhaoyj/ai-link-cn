@@ -5,9 +5,49 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Mon, 07 Dec 2026 21:28:53 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 10:07:00 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
+            <link>https://www.qbitai.com/2026/12/515980.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515980.html</guid>
+            <description>守护从终端到边缘的核心数据资产</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 08 Dec 2026 08:12:21 +0000</pubDate>
+        </item>
+        <item>
+            <title>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</title>
+            <link>https://www.qbitai.com/2026/12/515954.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515954.html</guid>
+            <description>87美元搓出复杂3D大作</description>
+            <category>模型发布</category>
+            <pubDate>Tue, 08 Dec 2026 05:59:40 +0000</pubDate>
+        </item>
+        <item>
+            <title>当算力狂奔，谁来调度数据中心的”算电热冷”？</title>
+            <link>https://www.qbitai.com/2026/12/515936.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515936.html</guid>
+            <description>光合智能物理 AI 引擎，重构算力基础设施“确定性”</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 08 Dec 2026 02:58:28 +0000</pubDate>
+        </item>
+        <item>
+            <title>阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</title>
+            <link>https://www.qbitai.com/2026/12/515917.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515917.html</guid>
+            <description>45秒直出、70个全模态参考</description>
+            <category>工具发现</category>
+            <pubDate>Tue, 08 Dec 2026 02:51:50 +0000</pubDate>
+        </item>
+        <item>
+            <title>Instinct and DoorDash team up for agent-led deliveries</title>
+            <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
+            <description>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of au...</description>
+            <category>全球动态</category>
+            <pubDate>Mon, 07 Dec 2026 23:21:34 +0000</pubDate>
+        </item>
         <item>
             <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs ca...</title>
             <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
@@ -31,46 +71,6 @@
             <description>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal ju...</description>
             <category>全球动态</category>
             <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
-        </item>
-        <item>
-            <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
-            <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</guid>
-            <description>Tesla said it is also dissolving its special committee that was formed to handle the merger.</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 07 Dec 2026 14:09:15 +0000</pubDate>
-        </item>
-        <item>
-            <title>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</title>
-            <link>https://www.qbitai.com/2026/12/515849.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515849.html</guid>
-            <description>20万用户验证、覆盖29省招录库</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 07 Dec 2026 10:21:18 +0000</pubDate>
-        </item>
-        <item>
-            <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
-            <link>https://www.qbitai.com/2026/12/515845.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515845.html</guid>
-            <description>蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM</description>
-            <category>开源动态</category>
-            <pubDate>Mon, 07 Dec 2026 09:22:45 +0000</pubDate>
-        </item>
-        <item>
-            <title>评测，正在成为端侧AI的“最后一公里”</title>
-            <link>https://www.qbitai.com/2026/12/515814.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515814.html</guid>
-            <description>评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 07 Dec 2026 08:03:39 +0000</pubDate>
-        </item>
-        <item>
-            <title>无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化</title>
-            <link>https://www.qbitai.com/2026/12/515803.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515803.html</guid>
-            <description>算力基础设施发展迎来基于RSI的第三次跃迁</description>
-            <category>技术前沿</category>
-            <pubDate>Mon, 07 Dec 2026 07:47:59 +0000</pubDate>
         </item>
     </channel>
 </rss>
