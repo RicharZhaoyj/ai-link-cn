@@ -5,9 +5,65 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Tue, 08 Dec 2026 10:07:00 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 01:42:10 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
+            <link>https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</guid>
+            <description>A whole list of reasons killed the merger. Even so, these companies will continue to get closer.</description>
+            <category>全球动态</category>
+            <pubDate>Tue, 08 Dec 2026 23:54:44 +0000</pubDate>
+        </item>
+        <item>
+            <title>Microsoft: AI agents evade humans, invented their own language, calls ...</title>
+            <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</guid>
+            <description>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to comm...</description>
+            <category>全球动态</category>
+            <pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+        </item>
+        <item>
+            <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
+            <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</guid>
+            <description>“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and t...</description>
+            <category>全球动态</category>
+            <pubDate>Tue, 08 Dec 2026 20:32:13 +0000</pubDate>
+        </item>
+        <item>
+            <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
+            <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</guid>
+            <description>For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting interse...</description>
+            <category>全球动态</category>
+            <pubDate>Tue, 08 Dec 2026 20:08:46 +0000</pubDate>
+        </item>
+        <item>
+            <title>全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜</title>
+            <link>https://www.qbitai.com/2026/12/516051.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516051.html</guid>
+            <description>把中国智算实战经验带向全球</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 08 Dec 2026 15:42:49 +0000</pubDate>
+        </item>
+        <item>
+            <title>打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</title>
+            <link>https://www.qbitai.com/2026/12/516032.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516032.html</guid>
+            <description>站到人与AI第一次交换意图的入口</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 08 Dec 2026 15:31:18 +0000</pubDate>
+        </item>
+        <item>
+            <title>倒计时1天！明天一起MEET2027！</title>
+            <link>https://www.qbitai.com/2026/12/515992.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515992.html</guid>
+            <description>就在明天，不见不散！</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 08 Dec 2026 10:33:26 +0000</pubDate>
+        </item>
         <item>
             <title>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</title>
             <link>https://www.qbitai.com/2026/12/515980.html</link>
@@ -15,62 +71,6 @@
             <description>守护从终端到边缘的核心数据资产</description>
             <category>技术前沿</category>
             <pubDate>Tue, 08 Dec 2026 08:12:21 +0000</pubDate>
-        </item>
-        <item>
-            <title>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</title>
-            <link>https://www.qbitai.com/2026/12/515954.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515954.html</guid>
-            <description>87美元搓出复杂3D大作</description>
-            <category>模型发布</category>
-            <pubDate>Tue, 08 Dec 2026 05:59:40 +0000</pubDate>
-        </item>
-        <item>
-            <title>当算力狂奔，谁来调度数据中心的”算电热冷”？</title>
-            <link>https://www.qbitai.com/2026/12/515936.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515936.html</guid>
-            <description>光合智能物理 AI 引擎，重构算力基础设施“确定性”</description>
-            <category>技术前沿</category>
-            <pubDate>Tue, 08 Dec 2026 02:58:28 +0000</pubDate>
-        </item>
-        <item>
-            <title>阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</title>
-            <link>https://www.qbitai.com/2026/12/515917.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/515917.html</guid>
-            <description>45秒直出、70个全模态参考</description>
-            <category>工具发现</category>
-            <pubDate>Tue, 08 Dec 2026 02:51:50 +0000</pubDate>
-        </item>
-        <item>
-            <title>Instinct and DoorDash team up for agent-led deliveries</title>
-            <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
-            <description>Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of au...</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 07 Dec 2026 23:21:34 +0000</pubDate>
-        </item>
-        <item>
-            <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs ca...</title>
-            <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
-            <description>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier ...</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
-        </item>
-        <item>
-            <title>Suno wants to redefine what counts as AI-generated music with new labe...</title>
-            <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</guid>
-            <description>The new label doesn't indicate that there was no or minimal use of AI in the creation process.</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 07 Dec 2026 20:00:00 +0000</pubDate>
-        </item>
-        <item>
-            <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid ...</title>
-            <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</guid>
-            <description>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal ju...</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
         </item>
     </channel>
 </rss>
