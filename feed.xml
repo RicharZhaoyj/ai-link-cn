@@ -5,72 +5,72 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 13 Dec 2026 12:02:31 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 06:08:27 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>Google may have paused its work with data labeling startup Mercor</title>
-            <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</guid>
-            <description>The news is ostensibly unrelated to accusations about Mercor's business in China.</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
+            <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
+            <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</guid>
+            <description>Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.</description>
+            <category>工具发现</category>
+            <pubDate>Sun, 13 Dec 2026 21:51:05 +0000</pubDate>
         </item>
         <item>
-            <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in f...</title>
-            <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</guid>
-            <description>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concern...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+            <title>Claude users’ biggest request is AI safety</title>
+            <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</guid>
+            <description>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the c...</description>
+            <category>模型发布</category>
+            <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
         </item>
         <item>
-            <title>OpenAI reportedly sees major revenue slowdown</title>
-            <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</guid>
-            <description>OpenAI reportedly missed most of its revenue targets in November.</description>
+            <title>There’s more to the AI viking slop that’s circulating the internet</title>
+            <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</guid>
+            <description>These videos echo Viking-inspired imagery that lingers around far-right political movements.</description>
             <category>全球动态</category>
-            <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
+            <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
         </item>
         <item>
-            <title>Qwen-SVG离大谱，连声音都能Coding了</title>
-            <link>https://www.qbitai.com/2026/12/516721.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516721.html</guid>
-            <description>纯代码Coding出有声视频</description>
+            <title>Researchers found that video games like Tetris can hinder AI cyberatta...</title>
+            <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</guid>
+            <description>Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>2026年度AI十大趋势发布｜量子位智库</title>
+            <link>https://www.qbitai.com/2026/12/516918.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516918.html</guid>
+            <description>如何组织智能成为关键命题</description>
+            <category>模型发布</category>
+            <pubDate>Sun, 13 Dec 2026 14:40:54 +0000</pubDate>
+        </item>
+        <item>
+            <title>经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027</title>
+            <link>https://www.qbitai.com/2026/12/516805.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516805.html</guid>
+            <description>量子计算将以“双指数规律”增长</description>
             <category>技术前沿</category>
-            <pubDate>Sat, 12 Dec 2026 06:51:10 +0000</pubDate>
+            <pubDate>Sun, 13 Dec 2026 14:35:32 +0000</pubDate>
         </item>
         <item>
-            <title>通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</title>
-            <link>https://www.qbitai.com/2026/12/516713.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516713.html</guid>
-            <description>机器人必须及时应对变化</description>
-            <category>开源动态</category>
-            <pubDate>Sat, 12 Dec 2026 04:21:43 +0000</pubDate>
-        </item>
-        <item>
-            <title>听懂，正在成为端侧智能的“第一瓶颈”</title>
-            <link>https://www.qbitai.com/2026/12/516705.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516705.html</guid>
-            <description>从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”</description>
+            <title>采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027</title>
+            <link>https://www.qbitai.com/2026/12/516849.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516849.html</guid>
+            <description>大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。</description>
             <category>技术前沿</category>
-            <pubDate>Sat, 12 Dec 2026 02:52:20 +0000</pubDate>
+            <pubDate>Sun, 13 Dec 2026 06:52:53 +0000</pubDate>
         </item>
         <item>
-            <title>京东这个Personal Agent，已经进化到替我尽孝了</title>
-            <link>https://www.qbitai.com/2026/12/516677.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516677.html</guid>
-            <description>把自家生态整闭环了…</description>
+            <title>OpenAI证明π与e代数独立，只用21页</title>
+            <link>https://www.qbitai.com/2026/12/516837.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/516837.html</guid>
+            <description>人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。</description>
             <category>技术前沿</category>
-            <pubDate>Sat, 12 Dec 2026 02:40:24 +0000</pubDate>
-        </item>
-        <item>
-            <title>Zoox co-founder’s newest project is a shape-shifting delivery robot</title>
-            <link>https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</guid>
-            <description>Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery f...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 12 Dec 2026 00:11:21 +0000</pubDate>
+            <pubDate>Sun, 13 Dec 2026 06:30:06 +0000</pubDate>
         </item>
     </channel>
 </rss>
