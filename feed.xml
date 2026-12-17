@@ -5,9 +5,17 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Thu, 17 Dec 2026 04:56:31 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 14:54:50 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what a...</title>
+            <link>https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</guid>
+            <description>Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press ...</description>
+            <category>全球动态</category>
+            <pubDate>Thu, 17 Dec 2026 14:30:22 +0000</pubDate>
+        </item>
         <item>
             <title>How Higgsfield built a fast-growing business around AI video</title>
             <link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
@@ -31,14 +39,6 @@
             <description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ...</description>
             <category>全球动态</category>
             <pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
-        </item>
-        <item>
-            <title>Google launches Titanium, its first dedicated frontier cyber model</title>
-            <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</guid>
-            <description>Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-da...</description>
-            <category>全球动态</category>
-            <pubDate>Wed, 16 Dec 2026 22:01:11 +0000</pubDate>
         </item>
         <item>
             <title>李连杰，已经在用Seedance 2.6了！</title>
