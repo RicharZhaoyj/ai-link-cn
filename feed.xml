@@ -5,72 +5,72 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Thu, 17 Dec 2026 14:54:50 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 20:21:07 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what a...</title>
-            <link>https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</guid>
-            <description>Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press ...</description>
+            <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled i...</title>
+            <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</guid>
+            <description>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if th...</description>
             <category>全球动态</category>
-            <pubDate>Thu, 17 Dec 2026 14:30:22 +0000</pubDate>
+            <pubDate>Thu, 17 Dec 2026 19:55:41 +0000</pubDate>
         </item>
         <item>
-            <title>How Higgsfield built a fast-growing business around AI video</title>
-            <link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</guid>
-            <description>Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com...</description>
+            <title>Small pipes could be a big business—if Autofac can automate it</title>
+            <link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</guid>
+            <description>Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket s...</description>
             <category>全球动态</category>
-            <pubDate>Thu, 17 Dec 2026 04:53:24 +0000</pubDate>
+            <pubDate>Thu, 17 Dec 2026 19:30:32 +0000</pubDate>
         </item>
         <item>
-            <title>Meta’s Muse can now make images and videos, so brace for holiday AI sl...</title>
-            <link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</guid>
-            <description>Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app...</description>
+            <title>Mistral takes aim at China’s open AI dominance with two new models</title>
+            <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</guid>
+            <description>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on ...</description>
             <category>全球动态</category>
-            <pubDate>Thu, 17 Dec 2026 01:09:22 +0000</pubDate>
+            <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
         </item>
         <item>
-            <title>Former AI researchers allege OpenAI and Anthropic bent safety standard...</title>
-            <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</guid>
-            <description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ...</description>
-            <category>全球动态</category>
-            <pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
+            <title>Lovable now lets you vibe-code native iOS and Android apps</title>
+            <link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</guid>
+            <description>The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's an...</description>
+            <category>工具发现</category>
+            <pubDate>Thu, 17 Dec 2026 18:09:35 +0000</pubDate>
         </item>
         <item>
-            <title>李连杰，已经在用Seedance 2.6了！</title>
-            <link>https://www.qbitai.com/2026/12/517567.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517567.html</guid>
-            <description>用上了5年前的芯片</description>
+            <title>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API</title>
+            <link>https://www.qbitai.com/2026/12/517829.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517829.html</guid>
+            <description>跨本体跨任务零样本泛化</description>
+            <category>开源动态</category>
+            <pubDate>Thu, 17 Dec 2026 11:50:19 +0000</pubDate>
+        </item>
+        <item>
+            <title>还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理</title>
+            <link>https://www.qbitai.com/2026/12/517821.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517821.html</guid>
+            <description>24小时AI自主科研系统，完全开源</description>
             <category>技术前沿</category>
-            <pubDate>Wed, 16 Dec 2026 10:43:47 +0000</pubDate>
+            <pubDate>Thu, 17 Dec 2026 11:48:44 +0000</pubDate>
         </item>
         <item>
-            <title>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</title>
-            <link>https://www.qbitai.com/2026/12/517585.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517585.html</guid>
-            <description>早4个月的RabbitVis：能拆122层，还省一半钱</description>
+            <title>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片</title>
+            <link>https://www.qbitai.com/2026/12/517805.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517805.html</guid>
+            <description>国产算力生态迎来新变量</description>
+            <category>开源动态</category>
+            <pubDate>Thu, 17 Dec 2026 10:54:26 +0000</pubDate>
+        </item>
+        <item>
+            <title>迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径</title>
+            <link>https://www.qbitai.com/2026/12/517786.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517786.html</guid>
+            <description>威云创达以空间智能与异构算力底座支撑物理AI落地</description>
             <category>技术前沿</category>
-            <pubDate>Wed, 16 Dec 2026 10:42:32 +0000</pubDate>
-        </item>
-        <item>
-            <title>百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA</title>
-            <link>https://www.qbitai.com/2026/12/517538.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517538.html</guid>
-            <description>AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。</description>
-            <category>技术前沿</category>
-            <pubDate>Wed, 16 Dec 2026 09:43:28 +0000</pubDate>
-        </item>
-        <item>
-            <title>AI迈向持续在线，模思智能发布MOSS-Live 1.1</title>
-            <link>https://www.qbitai.com/2026/12/517531.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517531.html</guid>
-            <description>模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1</description>
-            <category>模型发布</category>
-            <pubDate>Wed, 16 Dec 2026 07:33:27 +0000</pubDate>
+            <pubDate>Thu, 17 Dec 2026 10:00:11 +0000</pubDate>
         </item>
     </channel>
 </rss>
