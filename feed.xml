@@ -5,14 +5,54 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Fri, 18 Dec 2026 14:44:54 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 20:21:15 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>OpenAI adds live video chat to ChatGPT</title>
+            <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
+            <description>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see...</description>
+            <category>模型发布</category>
+            <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
+            <link>https://www.qbitai.com/2026/12/517984.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517984.html</guid>
+            <description>腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 18 Dec 2026 14:40:25 +0000</pubDate>
+        </item>
+        <item>
+            <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
+            <link>https://www.qbitai.com/2026/12/517972.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517972.html</guid>
+            <description>大Bench理论是对的</description>
+            <category>模型发布</category>
+            <pubDate>Fri, 18 Dec 2026 13:33:17 +0000</pubDate>
+        </item>
+        <item>
+            <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
+            <link>https://www.qbitai.com/2026/12/517873.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517873.html</guid>
+            <description>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 18 Dec 2026 09:38:37 +0000</pubDate>
+        </item>
+        <item>
+            <title>对话陈安妮：搞破产了都要做仿生Agent</title>
+            <link>https://www.qbitai.com/2026/12/517876.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517876.html</guid>
+            <description>Livo要做仿生大脑。</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 18 Dec 2026 09:38:27 +0000</pubDate>
+        </item>
         <item>
             <title>Thinking Machines launches its real-time AI model in limited preview</title>
             <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</guid>
-            <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi...</description>
+            <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin...</description>
             <category>全球动态</category>
             <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
         </item>
@@ -28,49 +68,9 @@
             <title>Grok offered suicide advice to a man who gambled away his savings, law...</title>
             <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</guid>
-            <description>The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypas...</description>
+            <description>The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide ...</description>
             <category>全球动态</category>
             <pubDate>Thu, 17 Dec 2026 22:16:36 +0000</pubDate>
-        </item>
-        <item>
-            <title>Mercor acknowledges customers paused projects after security incident</title>
-            <link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</guid>
-            <description>The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a...</description>
-            <category>全球动态</category>
-            <pubDate>Thu, 17 Dec 2026 20:58:38 +0000</pubDate>
-        </item>
-        <item>
-            <title>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API</title>
-            <link>https://www.qbitai.com/2026/12/517829.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517829.html</guid>
-            <description>跨本体跨任务零样本泛化</description>
-            <category>开源动态</category>
-            <pubDate>Thu, 17 Dec 2026 11:50:19 +0000</pubDate>
-        </item>
-        <item>
-            <title>还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理</title>
-            <link>https://www.qbitai.com/2026/12/517821.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517821.html</guid>
-            <description>24小时AI自主科研系统，完全开源</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 17 Dec 2026 11:48:44 +0000</pubDate>
-        </item>
-        <item>
-            <title>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片</title>
-            <link>https://www.qbitai.com/2026/12/517805.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517805.html</guid>
-            <description>国产算力生态迎来新变量</description>
-            <category>开源动态</category>
-            <pubDate>Thu, 17 Dec 2026 10:54:26 +0000</pubDate>
-        </item>
-        <item>
-            <title>迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径</title>
-            <link>https://www.qbitai.com/2026/12/517786.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517786.html</guid>
-            <description>威云创达以空间智能与异构算力底座支撑物理AI落地</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 17 Dec 2026 10:00:11 +0000</pubDate>
         </item>
     </channel>
 </rss>
