@@ -5,9 +5,33 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Fri, 18 Dec 2026 20:21:15 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 04:13:48 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocal...</title>
+            <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</guid>
+            <description>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his lis...</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
+        </item>
+        <item>
+            <title>EFF calls on Google to let everyone turn off AI in Search, launches an...</title>
+            <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</guid>
+            <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi...</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
+        </item>
+        <item>
+            <title>Anthropic wants to pace AI development. Wall Street is betting on acce...</title>
+            <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
+            <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p...</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
+        </item>
         <item>
             <title>OpenAI adds live video chat to ChatGPT</title>
             <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
@@ -47,30 +71,6 @@
             <description>Livo要做仿生大脑。</description>
             <category>技术前沿</category>
             <pubDate>Fri, 18 Dec 2026 09:38:27 +0000</pubDate>
-        </item>
-        <item>
-            <title>Thinking Machines launches its real-time AI model in limited preview</title>
-            <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</guid>
-            <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin...</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
-        </item>
-        <item>
-            <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
-            <link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</guid>
-            <description>Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell ...</description>
-            <category>工具发现</category>
-            <pubDate>Fri, 18 Dec 2026 01:02:00 +0000</pubDate>
-        </item>
-        <item>
-            <title>Grok offered suicide advice to a man who gambled away his savings, law...</title>
-            <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</guid>
-            <description>The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide ...</description>
-            <category>全球动态</category>
-            <pubDate>Thu, 17 Dec 2026 22:16:36 +0000</pubDate>
         </item>
     </channel>
 </rss>
