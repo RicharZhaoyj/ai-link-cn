@@ -5,40 +5,56 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 20 Dec 2026 14:08:07 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 19:50:13 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
-            <link>https://www.qbitai.com/2026/12/518027.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518027.html</guid>
-            <description>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</description>
-            <category>开源动态</category>
-            <pubDate>Sun, 20 Dec 2026 09:23:58 +0000</pubDate>
+            <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
+            <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
+            <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
         </item>
         <item>
-            <title>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</title>
-            <link>https://www.qbitai.com/2026/12/518025.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518025.html</guid>
-            <description>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</description>
+            <title>a16z’s Martin Casado has been so successful in AI, he’s building his o...</title>
+            <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
+            <description>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his ...</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</title>
+            <link>https://www.qbitai.com/2026/12/518200.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518200.html</guid>
+            <description>模型与硬件的协同边界，正在被重新定义</description>
             <category>技术前沿</category>
-            <pubDate>Sun, 20 Dec 2026 09:19:59 +0000</pubDate>
+            <pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
         </item>
         <item>
-            <title>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</title>
-            <link>https://www.qbitai.com/2026/12/518022.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518022.html</guid>
-            <description>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</description>
+            <title>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</title>
+            <link>https://www.qbitai.com/2026/12/518186.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518186.html</guid>
+            <description>从算得更少转向硬件代价最小</description>
             <category>开源动态</category>
-            <pubDate>Sun, 20 Dec 2026 07:11:46 +0000</pubDate>
+            <pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
         </item>
         <item>
-            <title>从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</title>
-            <link>https://www.qbitai.com/2026/12/518015.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518015.html</guid>
-            <description>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。</description>
+            <title>乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</title>
+            <link>https://www.qbitai.com/2026/12/518072.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518072.html</guid>
+            <description>俄罗斯方块专治顶级AI</description>
+            <category>模型发布</category>
+            <pubDate>Sun, 20 Dec 2026 12:53:41 +0000</pubDate>
+        </item>
+        <item>
+            <title>马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速</title>
+            <link>https://www.qbitai.com/2026/12/518024.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518024.html</guid>
+            <description>按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</description>
             <category>技术前沿</category>
-            <pubDate>Sun, 20 Dec 2026 07:04:25 +0000</pubDate>
+            <pubDate>Sun, 20 Dec 2026 12:47:42 +0000</pubDate>
         </item>
         <item>
             <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘...</title>
@@ -55,22 +71,6 @@
             <description>Anthropic said, "We expect this approach to be unpopular."</description>
             <category>全球动态</category>
             <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-        </item>
-        <item>
-            <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocal...</title>
-            <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</guid>
-            <description>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his lis...</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
-        </item>
-        <item>
-            <title>EFF calls on Google to let everyone turn off AI in Search, launches an...</title>
-            <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</guid>
-            <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi...</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
         </item>
     </channel>
 </rss>
