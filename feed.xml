@@ -5,9 +5,25 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sat, 19 Dec 2026 19:34:23 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 03:57:07 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘...</title>
+            <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
+            <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the...</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
+        </item>
+        <item>
+            <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its ...</title>
+            <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
+            <description>Anthropic said, "We expect this approach to be unpopular."</description>
+            <category>全球动态</category>
+            <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+        </item>
         <item>
             <title>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</title>
             <link>https://www.qbitai.com/2026/12/518011.html</link>
@@ -55,22 +71,6 @@
             <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi...</description>
             <category>全球动态</category>
             <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
-        </item>
-        <item>
-            <title>Anthropic wants to pace AI development. Wall Street is betting on acce...</title>
-            <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
-            <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p...</description>
-            <category>全球动态</category>
-            <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
-        </item>
-        <item>
-            <title>OpenAI adds live video chat to ChatGPT</title>
-            <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
-            <description>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see...</description>
-            <category>模型发布</category>
-            <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
         </item>
     </channel>
 </rss>
