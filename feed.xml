@@ -5,9 +5,41 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 20 Dec 2026 03:57:07 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:08:07 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
+            <link>https://www.qbitai.com/2026/12/518027.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518027.html</guid>
+            <description>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</description>
+            <category>开源动态</category>
+            <pubDate>Sun, 20 Dec 2026 09:23:58 +0000</pubDate>
+        </item>
+        <item>
+            <title>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</title>
+            <link>https://www.qbitai.com/2026/12/518025.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518025.html</guid>
+            <description>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 20 Dec 2026 09:19:59 +0000</pubDate>
+        </item>
+        <item>
+            <title>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</title>
+            <link>https://www.qbitai.com/2026/12/518022.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518022.html</guid>
+            <description>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</description>
+            <category>开源动态</category>
+            <pubDate>Sun, 20 Dec 2026 07:11:46 +0000</pubDate>
+        </item>
+        <item>
+            <title>从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</title>
+            <link>https://www.qbitai.com/2026/12/518015.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518015.html</guid>
+            <description>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 20 Dec 2026 07:04:25 +0000</pubDate>
+        </item>
         <item>
             <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘...</title>
             <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
@@ -23,38 +55,6 @@
             <description>Anthropic said, "We expect this approach to be unpopular."</description>
             <category>全球动态</category>
             <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-        </item>
-        <item>
-            <title>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</title>
-            <link>https://www.qbitai.com/2026/12/518011.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518011.html</guid>
-            <description>想成为死前发财的游戏界梵高。</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 19 Dec 2026 15:59:08 +0000</pubDate>
-        </item>
-        <item>
-            <title>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。</title>
-            <link>https://www.qbitai.com/2026/12/518009.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518009.html</guid>
-            <description>没拍到的东西，也能被AI猜出来了！</description>
-            <category>模型发布</category>
-            <pubDate>Sat, 19 Dec 2026 15:56:44 +0000</pubDate>
-        </item>
-        <item>
-            <title>A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元</title>
-            <link>https://www.qbitai.com/2026/12/517999.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517999.html</guid>
-            <description>A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 19 Dec 2026 07:39:59 +0000</pubDate>
-        </item>
-        <item>
-            <title>AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027</title>
-            <link>https://www.qbitai.com/2026/12/517993.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/517993.html</guid>
-            <description>从预测结构到设计功能，生命科学迎来关键跃迁</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 19 Dec 2026 00:48:24 +0000</pubDate>
         </item>
         <item>
             <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocal...</title>
