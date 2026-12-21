@@ -5,9 +5,33 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 20 Dec 2026 19:50:13 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 04:26:05 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>In India, astrology apps have overtaken dating apps, with a boost from...</title>
+            <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</guid>
+            <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl...</description>
+            <category>工具发现</category>
+            <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>‘Dune’ director says ‘there’s no AI in the film’</title>
+            <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</guid>
+            <description>"If it replaces human creativity, then there's a problem."</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
+        </item>
+        <item>
+            <title>US Senate passes new chip export controls</title>
+            <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</guid>
+            <description>The House could take up the bill on Monday.</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
+        </item>
         <item>
             <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
             <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
@@ -15,14 +39,6 @@
             <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
             <category>全球动态</category>
             <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-        </item>
-        <item>
-            <title>a16z’s Martin Casado has been so successful in AI, he’s building his o...</title>
-            <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
-            <description>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his ...</description>
-            <category>全球动态</category>
-            <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
         </item>
         <item>
             <title>端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</title>
@@ -55,22 +71,6 @@
             <description>按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</description>
             <category>技术前沿</category>
             <pubDate>Sun, 20 Dec 2026 12:47:42 +0000</pubDate>
-        </item>
-        <item>
-            <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘...</title>
-            <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
-            <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-        </item>
-        <item>
-            <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its ...</title>
-            <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
-            <description>Anthropic said, "We expect this approach to be unpopular."</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
         </item>
     </channel>
 </rss>
