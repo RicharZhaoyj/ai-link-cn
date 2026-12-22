@@ -5,7 +5,7 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Tue, 22 Dec 2026 15:11:28 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 15:37:21 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
@@ -15,6 +15,14 @@
             <description>Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many ...</description>
             <category>全球动态</category>
             <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”</title>
+            <link>https://www.qbitai.com/2026/12/518871.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518871.html</guid>
+            <description>允悲！</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 22 Dec 2026 14:06:26 +0000</pubDate>
         </item>
         <item>
             <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp ...</title>
@@ -47,14 +55,6 @@
             <description>纯电续航1100km</description>
             <category>技术前沿</category>
             <pubDate>Tue, 22 Dec 2026 09:50:34 +0000</pubDate>
-        </item>
-        <item>
-            <title>灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”</title>
-            <link>https://www.qbitai.com/2026/12/518786.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518786.html</guid>
-            <description>不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据</description>
-            <category>模型发布</category>
-            <pubDate>Tue, 22 Dec 2026 06:31:15 +0000</pubDate>
         </item>
         <item>
             <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then...</title>
