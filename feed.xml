@@ -5,9 +5,25 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Wed, 23 Dec 2026 15:34:10 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 21:06:51 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+            <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
+            <description>Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catc...</description>
+            <category>全球动态</category>
+            <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+        </item>
+        <item>
+            <title>Cloudflare reports 3,000% jump in cyberattack response calls in Decemb...</title>
+            <link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</guid>
+            <description>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over...</description>
+            <category>全球动态</category>
+            <pubDate>Wed, 23 Dec 2026 16:43:29 +0000</pubDate>
+        </item>
         <item>
             <title>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</title>
             <link>https://www.qbitai.com/2026/12/519073.html</link>
@@ -55,22 +71,6 @@
             <description>AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade ...</description>
             <category>全球动态</category>
             <pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
-        </item>
-        <item>
-            <title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
-            <link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</guid>
-            <description>Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu...</description>
-            <category>全球动态</category>
-            <pubDate>Tue, 22 Dec 2026 16:41:50 +0000</pubDate>
-        </item>
-        <item>
-            <title>Have your Muse talk to my Muse, and we’ll get something on the calenda...</title>
-            <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</guid>
-            <description>Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a...</description>
-            <category>全球动态</category>
-            <pubDate>Tue, 22 Dec 2026 15:45:15 +0000</pubDate>
         </item>
     </channel>
 </rss>
