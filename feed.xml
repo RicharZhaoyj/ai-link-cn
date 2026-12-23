@@ -5,24 +5,40 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Wed, 23 Dec 2026 05:04:44 +0000</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 15:34:10 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力</title>
-            <link>https://www.qbitai.com/2026/12/518900.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518900.html</guid>
-            <description>“已经一年没手写代码了”</description>
-            <category>模型发布</category>
-            <pubDate>Wed, 23 Dec 2026 00:07:51 +0000</pubDate>
+            <title>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</title>
+            <link>https://www.qbitai.com/2026/12/519073.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519073.html</guid>
+            <description>从数据基座到统一训练，让具身模型更快跑起来</description>
+            <category>开源动态</category>
+            <pubDate>Wed, 23 Dec 2026 14:10:35 +0000</pubDate>
         </item>
         <item>
-            <title>马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞</title>
-            <link>https://www.qbitai.com/2026/12/518892.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518892.html</guid>
-            <description>目标将入轨成本打下99%</description>
+            <title>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代</title>
+            <link>https://www.qbitai.com/2026/12/519067.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519067.html</guid>
+            <description>TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度</description>
+            <category>模型发布</category>
+            <pubDate>Wed, 23 Dec 2026 10:32:35 +0000</pubDate>
+        </item>
+        <item>
+            <title>WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点</title>
+            <link>https://www.qbitai.com/2026/12/519046.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519046.html</guid>
+            <description>覆盖基因组、转录组、蛋白质组学等20余种细分方向。</description>
             <category>技术前沿</category>
-            <pubDate>Tue, 22 Dec 2026 23:38:47 +0000</pubDate>
+            <pubDate>Wed, 23 Dec 2026 06:35:16 +0000</pubDate>
+        </item>
+        <item>
+            <title>李开复被问到「大睡理论」：有些公司睡一觉确实没了</title>
+            <link>https://www.qbitai.com/2026/12/519021.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519021.html</guid>
+            <description>李开复2027最新AI认知分享。</description>
+            <category>技术前沿</category>
+            <pubDate>Wed, 23 Dec 2026 05:52:33 +0000</pubDate>
         </item>
         <item>
             <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
@@ -55,22 +71,6 @@
             <description>Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a...</description>
             <category>全球动态</category>
             <pubDate>Tue, 22 Dec 2026 15:45:15 +0000</pubDate>
-        </item>
-        <item>
-            <title>教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”</title>
-            <link>https://www.qbitai.com/2026/12/518871.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518871.html</guid>
-            <description>允悲！</description>
-            <category>技术前沿</category>
-            <pubDate>Tue, 22 Dec 2026 14:06:26 +0000</pubDate>
-        </item>
-        <item>
-            <title>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</title>
-            <link>https://www.qbitai.com/2026/12/518852.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/518852.html</guid>
-            <description>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</description>
-            <category>模型发布</category>
-            <pubDate>Tue, 22 Dec 2026 12:54:47 +0000</pubDate>
         </item>
     </channel>
 </rss>
