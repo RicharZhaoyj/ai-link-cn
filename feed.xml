@@ -5,32 +5,40 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Fri, 25 Dec 2026 04:57:00 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 15:30:43 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
         <item>
-            <title>范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划</title>
-            <link>https://www.qbitai.com/2026/12/519396.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519396.html</guid>
-            <description>范式智能团队发布并开源端侧机器人规划模型 Phai-E1</description>
-            <category>模型发布</category>
-            <pubDate>Fri, 25 Dec 2026 03:44:33 +0000</pubDate>
+            <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
+            <link>https://www.qbitai.com/2026/12/519501.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519501.html</guid>
+            <description>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</description>
+            <category>开源动态</category>
+            <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
         </item>
         <item>
-            <title>语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别</title>
-            <link>https://www.qbitai.com/2026/12/519374.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519374.html</guid>
-            <description>方言也没问题</description>
+            <title>卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究</title>
+            <link>https://www.qbitai.com/2026/12/519486.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519486.html</guid>
+            <description>Adam之父也差点丢饭碗</description>
             <category>技术前沿</category>
-            <pubDate>Fri, 25 Dec 2026 03:37:53 +0000</pubDate>
+            <pubDate>Fri, 25 Dec 2026 07:27:55 +0000</pubDate>
         </item>
         <item>
-            <title>OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</title>
-            <link>https://www.qbitai.com/2026/12/519354.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519354.html</guid>
-            <description>17个Agent，自己把婚结了、娃养了</description>
+            <title>谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了</title>
+            <link>https://www.qbitai.com/2026/12/519467.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519467.html</guid>
+            <description>脏数据清洗、网页开发一句话搞定</description>
             <category>技术前沿</category>
-            <pubDate>Fri, 25 Dec 2026 01:13:15 +0000</pubDate>
+            <pubDate>Fri, 25 Dec 2026 07:24:56 +0000</pubDate>
+        </item>
+        <item>
+            <title>罕见，马斯克刚收购了一家德国公司</title>
+            <link>https://www.qbitai.com/2026/12/519455.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519455.html</guid>
+            <description>“需要制造制造机器的机器”</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 25 Dec 2026 06:46:15 +0000</pubDate>
         </item>
         <item>
             <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
@@ -55,14 +63,6 @@
             <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things...</description>
             <category>模型发布</category>
             <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-        </item>
-        <item>
-            <title>芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场</title>
-            <link>https://www.qbitai.com/2026/12/519330.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519330.html</guid>
-            <description>12月23日，海信举办以“致敬电影&amp;游戏发烧友”为主题的2027年度新品发布会</description>
-            <category>模型发布</category>
-            <pubDate>Thu, 24 Dec 2026 10:35:52 +0000</pubDate>
         </item>
         <item>
             <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the...</title>
