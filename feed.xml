@@ -5,9 +5,41 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Thu, 24 Dec 2026 21:04:42 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 04:57:00 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划</title>
+            <link>https://www.qbitai.com/2026/12/519396.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519396.html</guid>
+            <description>范式智能团队发布并开源端侧机器人规划模型 Phai-E1</description>
+            <category>模型发布</category>
+            <pubDate>Fri, 25 Dec 2026 03:44:33 +0000</pubDate>
+        </item>
+        <item>
+            <title>语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别</title>
+            <link>https://www.qbitai.com/2026/12/519374.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519374.html</guid>
+            <description>方言也没问题</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 25 Dec 2026 03:37:53 +0000</pubDate>
+        </item>
+        <item>
+            <title>OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</title>
+            <link>https://www.qbitai.com/2026/12/519354.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519354.html</guid>
+            <description>17个Agent，自己把婚结了、娃养了</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 25 Dec 2026 01:13:15 +0000</pubDate>
+        </item>
+        <item>
+            <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+            <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
+            <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d...</description>
+            <category>全球动态</category>
+            <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+        </item>
         <item>
             <title>Why tech made us feel insane this year</title>
             <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
@@ -33,44 +65,12 @@
             <pubDate>Thu, 24 Dec 2026 10:35:52 +0000</pubDate>
         </item>
         <item>
-            <title>全球第一！国产AI打破新药结构预测天花板，首选成功率达82%</title>
-            <link>https://www.qbitai.com/2026/12/519324.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519324.html</guid>
-            <description>亮出中国版“AI联合科学家”</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 24 Dec 2026 09:46:28 +0000</pubDate>
-        </item>
-        <item>
-            <title>AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台</title>
-            <link>https://www.qbitai.com/2026/12/519301.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519301.html</guid>
-            <description>开源RSI4S-Bench，实测科研Agent递归自我改进</description>
-            <category>模型发布</category>
-            <pubDate>Thu, 24 Dec 2026 09:07:01 +0000</pubDate>
-        </item>
-        <item>
-            <title>马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付</title>
-            <link>https://www.qbitai.com/2026/12/519293.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519293.html</guid>
-            <description>售价20万元一台</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 24 Dec 2026 08:09:12 +0000</pubDate>
-        </item>
-        <item>
             <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the...</title>
             <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</guid>
             <description>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</description>
             <category>全球动态</category>
             <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
-        </item>
-        <item>
-            <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
-            <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
-            <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat...</description>
-            <category>全球动态</category>
-            <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
         </item>
     </channel>
 </rss>
