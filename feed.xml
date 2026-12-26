@@ -5,9 +5,33 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sat, 26 Dec 2026 04:54:57 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 14:43:24 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
+            <link>https://www.qbitai.com/2026/12/519664.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519664.html</guid>
+            <description>从精准归因到能力演进</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 26 Dec 2026 06:31:51 +0000</pubDate>
+        </item>
+        <item>
+            <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
+            <link>https://www.qbitai.com/2026/12/519644.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519644.html</guid>
+            <description>探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
+        </item>
+        <item>
+            <title>千次才5元！DeepSeek开放图片搜索API</title>
+            <link>https://www.qbitai.com/2026/12/519626.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
+            <description>支持以文搜图、以图搜图及局部区域搜索。</description>
+            <category>技术前沿</category>
+            <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
+        </item>
         <item>
             <title>Claude被发现偷删训练数据！A社也承认了</title>
             <link>https://www.qbitai.com/2026/12/519593.html</link>
@@ -17,36 +41,12 @@
             <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
         </item>
         <item>
-            <title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
-            <link>https://www.qbitai.com/2026/12/519541.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519541.html</guid>
-            <description>6.3 Astra薅羊毛，薅了个寂寞</description>
-            <category>模型发布</category>
-            <pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
-        </item>
-        <item>
-            <title>产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027</title>
-            <link>https://www.qbitai.com/2026/12/519504.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519504.html</guid>
-            <description>产业AI走向去中心化</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 26 Dec 2026 01:41:15 +0000</pubDate>
-        </item>
-        <item>
             <title>2026 was the year AI pace-quitting became a thing</title>
             <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</guid>
             <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr...</description>
             <category>全球动态</category>
             <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
-        </item>
-        <item>
-            <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
-            <link>https://www.qbitai.com/2026/12/519501.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519501.html</guid>
-            <description>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</description>
-            <category>开源动态</category>
-            <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
         </item>
         <item>
             <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
