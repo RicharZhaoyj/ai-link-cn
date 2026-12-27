@@ -5,9 +5,41 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 27 Dec 2026 04:42:58 +0000</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 15:07:59 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
+            <link>https://www.qbitai.com/2026/12/519794.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519794.html</guid>
+            <description>AI正式进入许愿创作时代</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 27 Dec 2026 04:35:02 +0000</pubDate>
+        </item>
+        <item>
+            <title>237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</title>
+            <link>https://www.qbitai.com/2026/12/519778.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519778.html</guid>
+            <description>神经网络只是通向AGI的「脚手架」吗？</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 27 Dec 2026 04:32:38 +0000</pubDate>
+        </item>
+        <item>
+            <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
+            <link>https://www.qbitai.com/2026/12/519770.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519770.html</guid>
+            <description>终极目标是亲手下架Claude Code</description>
+            <category>模型发布</category>
+            <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
+        </item>
+        <item>
+            <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
+            <link>https://www.qbitai.com/2026/12/519757.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519757.html</guid>
+            <description>张量的欧几里得几何</description>
+            <category>技术前沿</category>
+            <pubDate>Sun, 27 Dec 2026 02:15:14 +0000</pubDate>
+        </item>
         <item>
             <title>North Korean crypto hacks are reportedly powered by AI and social engi...</title>
             <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
@@ -23,38 +55,6 @@
             <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us...</description>
             <category>全球动态</category>
             <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
-        </item>
-        <item>
-            <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
-            <link>https://www.qbitai.com/2026/12/519664.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519664.html</guid>
-            <description>从精准归因到能力演进</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 26 Dec 2026 06:31:51 +0000</pubDate>
-        </item>
-        <item>
-            <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
-            <link>https://www.qbitai.com/2026/12/519644.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519644.html</guid>
-            <description>探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 26 Dec 2026 06:25:13 +0000</pubDate>
-        </item>
-        <item>
-            <title>千次才5元！DeepSeek开放图片搜索API</title>
-            <link>https://www.qbitai.com/2026/12/519626.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
-            <description>支持以文搜图、以图搜图及局部区域搜索。</description>
-            <category>技术前沿</category>
-            <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
-        </item>
-        <item>
-            <title>Claude被发现偷删训练数据！A社也承认了</title>
-            <link>https://www.qbitai.com/2026/12/519593.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519593.html</guid>
-            <description>Claude此前就被质疑故意搞砸AI研究</description>
-            <category>模型发布</category>
-            <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
         </item>
         <item>
             <title>2026 was the year AI pace-quitting became a thing</title>
