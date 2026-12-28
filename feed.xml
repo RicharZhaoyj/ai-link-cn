@@ -5,9 +5,17 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Sun, 27 Dec 2026 20:26:04 +0000</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 05:07:45 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Trump warns Republicans that chip export bill would make attack on Tai...</title>
+            <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</guid>
+            <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export cont...</description>
+            <category>全球动态</category>
+            <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+        </item>
         <item>
             <title>Google says it’s adding guardrails to prevent Gemini from weakening cr...</title>
             <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
@@ -63,14 +71,6 @@
             <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h...</description>
             <category>全球动态</category>
             <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
-        </item>
-        <item>
-            <title>Study finds AI chatbots abandon safe medical advice when users push ba...</title>
-            <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
-            <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us...</description>
-            <category>全球动态</category>
-            <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
         </item>
     </channel>
 </rss>
