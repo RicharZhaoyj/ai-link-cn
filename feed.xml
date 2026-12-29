@@ -5,9 +5,57 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Tue, 29 Dec 2026 06:25:49 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 16:16:01 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
+            <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
+            <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se...</description>
+            <category>全球动态</category>
+            <pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>AI will get cheaper to use, and pricier to build, in 2027</title>
+            <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</guid>
+            <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri...</description>
+            <category>全球动态</category>
+            <pubDate>Tue, 29 Dec 2026 15:45:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
+            <link>https://www.qbitai.com/2026/12/520025.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
+            <description>国产算力快速适配</description>
+            <category>开源动态</category>
+            <pubDate>Tue, 29 Dec 2026 06:47:36 +0000</pubDate>
+        </item>
+        <item>
+            <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
+            <link>https://www.qbitai.com/2026/12/520014.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/520014.html</guid>
+            <description>OpenAI又把编程门槛打下来了！</description>
+            <category>工具发现</category>
+            <pubDate>Tue, 29 Dec 2026 04:56:02 +0000</pubDate>
+        </item>
+        <item>
+            <title>RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！</title>
+            <link>https://www.qbitai.com/2026/12/519999.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519999.html</guid>
+            <description>教机器人新本领，只需三步</description>
+            <category>模型发布</category>
+            <pubDate>Tue, 29 Dec 2026 03:17:30 +0000</pubDate>
+        </item>
+        <item>
+            <title>DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代</title>
+            <link>https://www.qbitai.com/2026/12/519988.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2026/12/519988.html</guid>
+            <description>“Agent一天，地上一年”</description>
+            <category>技术前沿</category>
+            <pubDate>Tue, 29 Dec 2026 02:51:21 +0000</pubDate>
+        </item>
         <item>
             <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
             <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
@@ -23,22 +71,6 @@
             <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun...</description>
             <category>全球动态</category>
             <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
-        </item>
-        <item>
-            <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-            <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
-            <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI ...</description>
-            <category>全球动态</category>
-            <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
-        </item>
-        <item>
-            <title>Trump warns Republicans that chip export bill would make attack on Tai...</title>
-            <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</guid>
-            <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export cont...</description>
-            <category>全球动态</category>
-            <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
         </item>
     </channel>
 </rss>
