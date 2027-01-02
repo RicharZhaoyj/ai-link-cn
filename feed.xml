@@ -5,9 +5,49 @@
         <link>https://ai.link.cn/</link>
         <description>最新AI工具资讯、AI对比评测、AI使用指南</description>
         <language>zh-CN</language>
-        <lastBuildDate>Fri, 01 Jan 2027 16:26:05 +0000</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 05:10:24 +0000</lastBuildDate>
         <atom:link href="https://ai.link.cn/feed.xml" rel="self" type="application/rss+xml" />
 
+        <item>
+            <title>How to regain control of your feed if you’re sticking with social medi...</title>
+            <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+            <guid isPermaLink="true">https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
+            <description>Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social me...</description>
+            <category>全球动态</category>
+            <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</title>
+            <link>https://www.qbitai.com/2027/01/520632.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2027/01/520632.html</guid>
+            <description>全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</description>
+            <category>模型发布</category>
+            <pubDate>Fri, 01 Jan 2027 14:33:22 +0000</pubDate>
+        </item>
+        <item>
+            <title>把AI训疯的研究，顶会ICLR给全满分</title>
+            <link>https://www.qbitai.com/2027/01/520618.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2027/01/520618.html</guid>
+            <description>岁月静好的数据也能训出“降临派”AI。</description>
+            <category>技术前沿</category>
+            <pubDate>Fri, 01 Jan 2027 08:24:00 +0000</pubDate>
+        </item>
+        <item>
+            <title>一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了</title>
+            <link>https://www.qbitai.com/2027/01/520603.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2027/01/520603.html</guid>
+            <description>16张卡单月抠出10万利润</description>
+            <category>开源动态</category>
+            <pubDate>Fri, 01 Jan 2027 08:22:55 +0000</pubDate>
+        </item>
+        <item>
+            <title>越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</title>
+            <link>https://www.qbitai.com/2027/01/520542.html</link>
+            <guid isPermaLink="true">https://www.qbitai.com/2027/01/520542.html</guid>
+            <description>刚道歉又翻车了……</description>
+            <category>模型发布</category>
+            <pubDate>Fri, 01 Jan 2027 07:36:24 +0000</pubDate>
+        </item>
         <item>
             <title>AI is coming up with math that even experts find strange</title>
             <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
@@ -25,52 +65,12 @@
             <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
         </item>
         <item>
-            <title>这年头具身大模型的就业面，属实有点广了啊…</title>
-            <link>https://www.qbitai.com/2026/12/520408.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/520408.html</guid>
-            <description>模型能力用于新的行业作业任务</description>
-            <category>开源动态</category>
-            <pubDate>Thu, 31 Dec 2026 08:16:03 +0000</pubDate>
-        </item>
-        <item>
-            <title>亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞</title>
-            <link>https://www.qbitai.com/2026/12/520409.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/520409.html</guid>
-            <description>「我们真是一群弱智。」</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
-        </item>
-        <item>
-            <title>马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗</title>
-            <link>https://www.qbitai.com/2026/12/520392.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/520392.html</guid>
-            <description>唐诗、宋词、元曲、明清小说、AI短剧。</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 31 Dec 2026 07:51:19 +0000</pubDate>
-        </item>
-        <item>
-            <title>清华三兄弟：Skydive还需要更本质的创新</title>
-            <link>https://www.qbitai.com/2026/12/520348.html</link>
-            <guid isPermaLink="true">https://www.qbitai.com/2026/12/520348.html</guid>
-            <description>时空稀疏视觉大模型XeeAGI，面世了</description>
-            <category>技术前沿</category>
-            <pubDate>Thu, 31 Dec 2026 07:40:32 +0000</pubDate>
-        </item>
-        <item>
             <title>How to get the AI pop-ups in your Google Docs to go away</title>
             <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
             <guid isPermaLink="true">https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</guid>
             <description>Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.</description>
             <category>全球动态</category>
             <pubDate>Wed, 30 Dec 2026 15:27:00 +0000</pubDate>
-        </item>
-        <item>
-            <title>Meta has been selling a sunny story about AI, but in private, its chie...</title>
-            <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
-            <guid isPermaLink="true">https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</guid>
-            <description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
-            <category>全球动态</category>
-            <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
         </item>
     </channel>
 </rss>
